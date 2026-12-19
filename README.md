@@ -22,9 +22,19 @@ markers straight to DaVinci Resolve, Audacity, YouTube chapters, light cues or M
 | 🤖 **AI agents** | https://gryphome.eu/analysis/mcp — one-line MCP install for Claude, Cursor and others |
 | 📄 **Docs** | [Response format](docs/response-format.md) · [Moving from Spotify](docs/spotify-migration.md) · [OpenAPI spec](openapi.json) |
 | 🎵 **Results** | [Three real analyses with every export](sample-results/) |
+| 🎬 **Videos** | [NIKAVOX on YouTube](https://www.youtube.com/@NIKAVOX): physics simulations driven by the analysis |
 
 This repository has **usage examples, real results and the MCP adapter**. The
 analysis itself runs as a hosted service; its code is not in this repository.
+
+## See it in action
+
+Videos from the [NIKAVOX](https://www.youtube.com/@NIKAVOX) YouTube channel,
+where the analysis drives physics simulations:
+
+| [![How a machine learns to listen](https://i.ytimg.com/vi/RzK3Rpt12aE/mqdefault.jpg)](https://www.youtube.com/watch?v=RzK3Rpt12aE) | [![Sky High marble race](https://i.ytimg.com/vi/8JlbqeA9Koo/mqdefault.jpg)](https://www.youtube.com/watch?v=8JlbqeA9Koo) | [![Max Brhon – Humanity marble race](https://i.ytimg.com/vi/8jDtvr-KXmk/mqdefault.jpg)](https://www.youtube.com/watch?v=8jDtvr-KXmk) |
+|---|---|---|
+| **How a machine learns to listen**: rhythm, energy, brightness, voice and harmony, behind the scenes | **Sky High**: every buildup and drop comes from the [analysis of this track](sample-results/elektronomia-sky-high/) | **Max Brhon – Humanity**: sections and drops steer the race; [its full result](sample-results/max-brhon-humanity/) |
 
 ## Contents
 
