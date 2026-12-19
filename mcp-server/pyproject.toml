@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "song-structure-mcp"
+version = "1.0.0"
+description = "MCP server that gives AI agents ears: song sections, drops, beats, tempo and key from an audio file"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Maya Oakes", email = "kontakt@gryphome.eu" }]
+requires-python = ">=3.10"
+dependencies = ["mcp>=2,<3", "httpx"]
+keywords = ["mcp", "model-context-protocol", "music", "audio", "song-structure", "bpm", "beats", "drops", "claude"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Sound/Audio :: Analysis",
+    "Intended Audience :: Developers",
+]
+
+[project.urls]
+Homepage = "https://gryphome.eu/analysis/mcp"
+Source = "https://github.com/akonkia/song-structure-analysis-api/tree/main/mcp-server"
+Documentation = "https://gryphome.eu/analysis/mcp"
+Changelog = "https://gryphome.eu/analysis/changelog"
+
+[project.scripts]
+song-structure-mcp = "music_mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["music_mcp_server"]

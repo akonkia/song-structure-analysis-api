@@ -33,7 +33,8 @@ MCP server that gives AI agents "ears": wraps the Song Structure Analysis API
 Local use (stdio, Claude Desktop / Claude Code / Cursor). Each user runs it on
 their own machine with their own API key. With uv it needs no setup:
 
-    uv run https://gryphome.eu/analysis/mcp/music_mcp_server.py
+    uvx song-structure-mcp                                       # from PyPI
+    uv run https://gryphome.eu/analysis/mcp/music_mcp_server.py   # this file
 
 or, without uv:
 
@@ -381,5 +382,10 @@ async def section_at(track_id: str, time_s: float) -> dict:
             "next_drop_s": r3(drops[0]) if drops else None}
 
 
-if __name__ == "__main__":
+def main():
+    """Entry point of the song-structure-mcp command (stdio)."""
     mcp.run()
+
+
+if __name__ == "__main__":
+    main()

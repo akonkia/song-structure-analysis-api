@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.akonkia/song-structure-analysis",
+  "description": "Song sections, drops, beats, tempo and key from an audio file, for editing and lights.",
+  "repository": {
+    "url": "https://github.com/akonkia/song-structure-analysis-api",
+    "source": "github",
+    "subfolder": "mcp-server"
+  },
+  "websiteUrl": "https://gryphome.eu/analysis/mcp",
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "song-structure-mcp",
+      "version": "1.0.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "MUSIC_API_KEY",
+          "description": "Your API key. Without one: one analysis a day.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "MUSIC_API_URL",
+          "description": "Set to https://song-structure-analysis.p.rapidapi.com when the key is a RapidAPI key.",
+          "isRequired": false
+        },
+        {
+          "name": "RAPIDAPI_HOST",
+          "description": "Set to song-structure-analysis.p.rapidapi.com when the key is a RapidAPI key.",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
