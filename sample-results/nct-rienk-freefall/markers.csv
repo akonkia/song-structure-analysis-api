@@ -1,0 +1,22 @@
+kind,name,label,start_s,end_s,duration_s,timecode,bars,energy,loudness_db,trend,strength,vocals,vocal_share
+section,Intro,intro,0.000,38.638,38.638,00:00:00:00,28,0.459,-23.5,rising,,yes,0.991
+section,Groove 1,groove,38.638,46.208,7.570,00:00:38:16,6,0.630,-17.3,falling,,no,0.454
+section,Drop 1,drop,46.208,88.375,42.167,00:00:46:05,31,0.829,-10.2,steady,,no,0.097
+section,Breakdown 1,breakdown,88.375,93.785,5.410,00:01:28:09,4,0.087,-36.9,steady,,no,0.000
+section,Groove 2,groove,93.785,115.868,22.082,00:01:33:20,16,0.701,-14.8,steady,,yes,1.000
+section,Breakdown 2,breakdown,115.868,138.275,22.407,00:01:55:22,17,0.554,-20.0,rising,,yes,0.908
+section,Buildup,buildup,138.275,143.453,5.178,00:02:18:07,4,0.357,-27.2,rising,,no,0.000
+section,Drop 2,drop,143.453,181.719,38.266,00:02:23:11,28,0.803,-11.1,falling,,no,0.000
+section,Outro,outro,181.719,188.523,6.803,00:03:01:18,5,0.014,-39.5,falling,,no,0.000
+event,vocals_in,vocals_in,0.348,42.075,41.727,00:00:00:09,,,,,0.77,,
+event,vocals_out,vocals_out,42.075,42.075,0.000,00:00:42:02,,,,,,,
+event,drop,drop,46.208,46.208,0.000,00:00:46:05,,,,,0.68,,
+event,vocals_in,vocals_in,60.395,64.482,4.087,00:01:00:10,,,,,0.88,,
+event,vocals_out,vocals_out,64.482,64.482,0.000,00:01:04:12,,,,,,,
+event,breakdown_start,breakdown_start,88.375,88.375,0.000,00:01:28:09,,,,,,,
+event,vocals_in,vocals_in,93.785,136.208,42.423,00:01:33:20,,,,,0.8,,
+event,breakdown_start,breakdown_start,115.868,115.868,0.000,00:01:55:22,,,,,,,
+event,vocals_out,vocals_out,136.208,136.208,0.000,00:02:16:05,,,,,,,
+event,buildup_start,buildup_start,138.275,143.453,5.178,00:02:18:07,,,,,,,
+event,drop,drop,143.453,143.453,0.000,00:02:23:11,,,,,1.0,,
+event,outro_start,outro_start,181.719,181.719,0.000,00:03:01:18,,,,,,,

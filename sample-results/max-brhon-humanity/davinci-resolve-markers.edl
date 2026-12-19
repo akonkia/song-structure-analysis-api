@@ -1,0 +1,23 @@
+TITLE: Max Brhon - Humanity
+FCM: NON-DROP FRAME
+
+001  001      V     C        01:00:00:00 01:00:00:01 01:00:00:00 01:00:00:01
+ |C:ResolveColorBlue |M:Intro |D:874
+
+002  001      V     C        01:00:34:24 01:00:35:00 01:00:34:24 01:00:35:00
+ |C:ResolveColorYellow |M:Buildup 1 |D:437
+
+003  001      V     C        01:00:52:11 01:00:52:12 01:00:52:11 01:00:52:12
+ |C:ResolveColorRed |M:Drop 1 |D:886
+
+004  001      V     C        01:01:27:22 01:01:27:23 01:01:27:22 01:01:27:23
+ |C:ResolveColorCyan |M:Breakdown |D:859
+
+005  001      V     C        01:02:02:06 01:02:02:07 01:02:02:06 01:02:02:07
+ |C:ResolveColorYellow |M:Buildup 2 |D:436
+
+006  001      V     C        01:02:19:17 01:02:19:18 01:02:19:17 01:02:19:18
+ |C:ResolveColorRed |M:Drop 2 |D:887
+
+007  001      V     C        01:02:55:04 01:02:55:05 01:02:55:04 01:02:55:05
+ |C:ResolveColorPurple |M:Outro |D:571

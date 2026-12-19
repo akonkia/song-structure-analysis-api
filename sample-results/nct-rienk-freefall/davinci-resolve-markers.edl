@@ -1,0 +1,29 @@
+TITLE: NCT & Rienk - Freefall
+FCM: NON-DROP FRAME
+
+001  001      V     C        01:00:00:00 01:00:00:01 01:00:00:00 01:00:00:01
+ |C:ResolveColorBlue |M:Intro |D:966
+
+002  001      V     C        01:00:38:16 01:00:38:17 01:00:38:16 01:00:38:17
+ |C:ResolveColorGreen |M:Groove 1 |D:189
+
+003  001      V     C        01:00:46:05 01:00:46:06 01:00:46:05 01:00:46:06
+ |C:ResolveColorRed |M:Drop 1 |D:1054
+
+004  001      V     C        01:01:28:09 01:01:28:10 01:01:28:09 01:01:28:10
+ |C:ResolveColorCyan |M:Breakdown 1 |D:135
+
+005  001      V     C        01:01:33:20 01:01:33:21 01:01:33:20 01:01:33:21
+ |C:ResolveColorGreen |M:Groove 2 |D:552
+
+006  001      V     C        01:01:55:22 01:01:55:23 01:01:55:22 01:01:55:23
+ |C:ResolveColorCyan |M:Breakdown 2 |D:560
+
+007  001      V     C        01:02:18:07 01:02:18:08 01:02:18:07 01:02:18:08
+ |C:ResolveColorYellow |M:Buildup |D:129
+
+008  001      V     C        01:02:23:11 01:02:23:12 01:02:23:11 01:02:23:12
+ |C:ResolveColorRed |M:Drop 2 |D:957
+
+009  001      V     C        01:03:01:18 01:03:01:19 01:03:01:18 01:03:01:19
+ |C:ResolveColorPurple |M:Outro |D:170

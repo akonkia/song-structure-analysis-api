@@ -1,0 +1,2271 @@
+{
+ "schema": "lightcues.v1",
+ "source": "Elektronomia - Sky High",
+ "tempo": 127.994,
+ "cues": [
+  {
+   "t": 0.0,
+   "type": "look",
+   "section": "Intro",
+   "colour": "#3050ff",
+   "intensity": 0.65,
+   "duration": 14.861
+  },
+  {
+   "t": 14.861,
+   "type": "look",
+   "section": "Groove",
+   "colour": "#30e070",
+   "intensity": 0.93,
+   "duration": 15.488
+  },
+  {
+   "t": 14.861,
+   "type": "hit",
+   "section": "Bass in",
+   "intensity": 0.6,
+   "duration": 0.2,
+   "colour": "#ffffff"
+  },
+  {
+   "t": 30.348,
+   "type": "look",
+   "section": "Buildup 1",
+   "colour": "#ffd000",
+   "intensity": 0.86,
+   "duration": 16.393
+  },
+  {
+   "t": 30.348,
+   "type": "strobe",
+   "section": "Buildup 1",
+   "duration": 16.393,
+   "rate_start_hz": 1.07,
+   "rate_end_hz": 16.0,
+   "intensity_start": 0.3,
+   "intensity_end": 1.0,
+   "curve": "exponential"
+  },
+  {
+   "t": 45.349,
+   "type": "blackout",
+   "section": "Drop 1",
+   "duration": 1.393
+  },
+  {
+   "t": 46.742,
+   "type": "look",
+   "section": "Drop 1",
+   "colour": "#ff2040",
+   "intensity": 0.99,
+   "duration": 30.534
+  },
+  {
+   "t": 46.742,
+   "type": "hit",
+   "section": "Drop 1",
+   "intensity": 1.0,
+   "duration": 0.25,
+   "colour": "#ffffff"
+  },
+  {
+   "t": 47.206,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.94,
+   "duration": 0.244,
+   "colour": "#238df7"
+  },
+  {
+   "t": 47.694,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.94,
+   "duration": 0.232,
+   "colour": "#29a3f7"
+  },
+  {
+   "t": 48.158,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#2aa4f7"
+  },
+  {
+   "t": 48.623,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.96,
+   "duration": 0.244,
+   "colour": "#2b95f7"
+  },
+  {
+   "t": 49.11,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#28f8e4"
+  },
+  {
+   "t": 49.575,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#27f7f4"
+  },
+  {
+   "t": 50.039,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#2ae1f7"
+  },
+  {
+   "t": 50.503,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#28e3f7"
+  },
+  {
+   "t": 50.968,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#2ad7f8"
+  },
+  {
+   "t": 51.432,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#2b59f8"
+  },
+  {
+   "t": 51.897,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.85,
+   "duration": 0.244,
+   "colour": "#2d58f8"
+  },
+  {
+   "t": 52.384,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#2a63f7"
+  },
+  {
+   "t": 52.849,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#2b5ef7"
+  },
+  {
+   "t": 53.313,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#2a5af7"
+  },
+  {
+   "t": 53.777,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#2b56f7"
+  },
+  {
+   "t": 54.242,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.96,
+   "duration": 0.244,
+   "colour": "#29d8f8"
+  },
+  {
+   "t": 54.729,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.95,
+   "duration": 0.232,
+   "colour": "#29e6f8"
+  },
+  {
+   "t": 55.194,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.95,
+   "duration": 0.244,
+   "colour": "#2c58f8"
+  },
+  {
+   "t": 55.681,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#2d58f7"
+  },
+  {
+   "t": 56.146,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.96,
+   "duration": 0.232,
+   "colour": "#2d57f7"
+  },
+  {
+   "t": 56.61,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#29e3f8"
+  },
+  {
+   "t": 57.075,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#29daf8"
+  },
+  {
+   "t": 57.539,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#2ac2f7"
+  },
+  {
+   "t": 58.003,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#29c3f7"
+  },
+  {
+   "t": 58.468,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.93,
+   "duration": 0.244,
+   "colour": "#2c57f7"
+  },
+  {
+   "t": 58.955,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#2c58f8"
+  },
+  {
+   "t": 59.42,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.85,
+   "duration": 0.232,
+   "colour": "#2c56f7"
+  },
+  {
+   "t": 59.884,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.81,
+   "duration": 0.232,
+   "colour": "#2954f7"
+  },
+  {
+   "t": 60.349,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.73,
+   "duration": 0.232,
+   "colour": "#2790f7"
+  },
+  {
+   "t": 60.813,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.7,
+   "duration": 0.232,
+   "colour": "#2474f6"
+  },
+  {
+   "t": 61.277,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.78,
+   "duration": 0.232,
+   "colour": "#245ef6"
+  },
+  {
+   "t": 61.742,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.9,
+   "duration": 0.244,
+   "colour": "#24b6f7"
+  },
+  {
+   "t": 62.229,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.95,
+   "duration": 0.232,
+   "colour": "#27e1f8"
+  },
+  {
+   "t": 62.694,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.94,
+   "duration": 0.232,
+   "colour": "#27f8ef"
+  },
+  {
+   "t": 63.158,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#2adaf8"
+  },
+  {
+   "t": 63.623,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.96,
+   "duration": 0.244,
+   "colour": "#29f1f8"
+  },
+  {
+   "t": 64.11,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#27f8f0"
+  },
+  {
+   "t": 64.575,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#25f8e2"
+  },
+  {
+   "t": 65.039,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#28ecf8"
+  },
+  {
+   "t": 65.503,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#25f8e1"
+  },
+  {
+   "t": 65.968,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.93,
+   "duration": 0.244,
+   "colour": "#28f8f6"
+  },
+  {
+   "t": 66.456,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.221,
+   "colour": "#27f8ea"
+  },
+  {
+   "t": 66.897,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.87,
+   "duration": 0.244,
+   "colour": "#28eaf8"
+  },
+  {
+   "t": 67.384,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.94,
+   "duration": 0.232,
+   "colour": "#27d1f7"
+  },
+  {
+   "t": 67.849,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#2b57f8"
+  },
+  {
+   "t": 68.313,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.244,
+   "colour": "#27e8f8"
+  },
+  {
+   "t": 68.801,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#27e6f8"
+  },
+  {
+   "t": 69.265,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.95,
+   "duration": 0.232,
+   "colour": "#26f8dd"
+  },
+  {
+   "t": 69.73,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.95,
+   "duration": 0.232,
+   "colour": "#27f8ef"
+  },
+  {
+   "t": 70.194,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.94,
+   "duration": 0.232,
+   "colour": "#28f8f2"
+  },
+  {
+   "t": 70.658,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#2c59f8"
+  },
+  {
+   "t": 71.123,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.96,
+   "duration": 0.244,
+   "colour": "#29eaf8"
+  },
+  {
+   "t": 71.61,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#27f8e9"
+  },
+  {
+   "t": 72.075,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.94,
+   "duration": 0.232,
+   "colour": "#26f8e9"
+  },
+  {
+   "t": 72.539,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#28eaf8"
+  },
+  {
+   "t": 73.004,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.94,
+   "duration": 0.232,
+   "colour": "#26f8e8"
+  },
+  {
+   "t": 73.468,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.244,
+   "colour": "#28f6f8"
+  },
+  {
+   "t": 73.956,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.92,
+   "duration": 0.221,
+   "colour": "#27f8ed"
+  },
+  {
+   "t": 74.397,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.85,
+   "duration": 0.244,
+   "colour": "#28e8f8"
+  },
+  {
+   "t": 74.884,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#27cef7"
+  },
+  {
+   "t": 75.349,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#29c0f7"
+  },
+  {
+   "t": 75.813,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.91,
+   "duration": 0.244,
+   "colour": "#27def8"
+  },
+  {
+   "t": 76.301,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#29c4f7"
+  },
+  {
+   "t": 76.765,
+   "type": "pulse",
+   "section": "Drop 1",
+   "intensity": 0.78,
+   "duration": 0.256,
+   "colour": "#27f7f8"
+  },
+  {
+   "t": 77.276,
+   "type": "look",
+   "section": "Breakdown",
+   "colour": "#00c8ff",
+   "intensity": 0.47,
+   "duration": 7.663
+  },
+  {
+   "t": 84.939,
+   "type": "look",
+   "section": "Buildup 2",
+   "colour": "#ffd000",
+   "intensity": 0.79,
+   "duration": 14.536
+  },
+  {
+   "t": 84.939,
+   "type": "strobe",
+   "section": "Buildup 2",
+   "duration": 14.536,
+   "rate_start_hz": 1.07,
+   "rate_end_hz": 16.0,
+   "intensity_start": 0.3,
+   "intensity_end": 1.0,
+   "curve": "exponential"
+  },
+  {
+   "t": 99.005,
+   "type": "blackout",
+   "section": "Drop 2",
+   "duration": 0.469
+  },
+  {
+   "t": 99.474,
+   "type": "look",
+   "section": "Drop 2",
+   "colour": "#ff2040",
+   "intensity": 0.97,
+   "duration": 30.0
+  },
+  {
+   "t": 99.474,
+   "type": "hit",
+   "section": "Drop 2",
+   "intensity": 1.0,
+   "duration": 0.25,
+   "colour": "#ffffff"
+  },
+  {
+   "t": 99.962,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.88,
+   "duration": 0.232,
+   "colour": "#23f6b1"
+  },
+  {
+   "t": 100.426,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#24f6a4"
+  },
+  {
+   "t": 100.891,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#26f7a2"
+  },
+  {
+   "t": 101.355,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#26f7a2"
+  },
+  {
+   "t": 101.82,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#27f68a"
+  },
+  {
+   "t": 102.284,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.88,
+   "duration": 0.244,
+   "colour": "#24f679"
+  },
+  {
+   "t": 102.772,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#26f66c"
+  },
+  {
+   "t": 103.236,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#25f77e"
+  },
+  {
+   "t": 103.7,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#22f64e"
+  },
+  {
+   "t": 104.165,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.88,
+   "duration": 0.232,
+   "colour": "#20f641"
+  },
+  {
+   "t": 104.629,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.244,
+   "colour": "#22f625"
+  },
+  {
+   "t": 105.117,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#28f621"
+  },
+  {
+   "t": 105.581,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#37f61f"
+  },
+  {
+   "t": 106.046,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#43f61e"
+  },
+  {
+   "t": 106.51,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.88,
+   "duration": 0.232,
+   "colour": "#4ef61d"
+  },
+  {
+   "t": 106.974,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.86,
+   "duration": 0.244,
+   "colour": "#5df61b"
+  },
+  {
+   "t": 107.462,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.88,
+   "duration": 0.232,
+   "colour": "#5df61a"
+  },
+  {
+   "t": 107.926,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#73f618"
+  },
+  {
+   "t": 108.391,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#6ff617"
+  },
+  {
+   "t": 108.855,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#9df616"
+  },
+  {
+   "t": 109.32,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#aff616"
+  },
+  {
+   "t": 109.784,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.88,
+   "duration": 0.244,
+   "colour": "#b9f614"
+  },
+  {
+   "t": 110.272,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#c6f613"
+  },
+  {
+   "t": 110.736,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#c8f612"
+  },
+  {
+   "t": 111.2,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#f1f610"
+  },
+  {
+   "t": 111.665,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.88,
+   "duration": 0.232,
+   "colour": "#f5ee0d"
+  },
+  {
+   "t": 112.129,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.244,
+   "colour": "#f5d90e"
+  },
+  {
+   "t": 112.617,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#d7f610"
+  },
+  {
+   "t": 113.081,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#f6e20f"
+  },
+  {
+   "t": 113.546,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#f5dc0e"
+  },
+  {
+   "t": 114.01,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#f5da0f"
+  },
+  {
+   "t": 114.474,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.88,
+   "duration": 0.244,
+   "colour": "#f6d00f"
+  },
+  {
+   "t": 114.962,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.88,
+   "duration": 0.232,
+   "colour": "#d1f60f"
+  },
+  {
+   "t": 115.426,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#caf60e"
+  },
+  {
+   "t": 115.891,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#bbf611"
+  },
+  {
+   "t": 116.355,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#c1f612"
+  },
+  {
+   "t": 116.82,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#bff612"
+  },
+  {
+   "t": 117.284,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.244,
+   "colour": "#d1f610"
+  },
+  {
+   "t": 117.772,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#c1f611"
+  },
+  {
+   "t": 118.236,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#b9f612"
+  },
+  {
+   "t": 118.7,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#d5f60e"
+  },
+  {
+   "t": 119.165,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#f5e10c"
+  },
+  {
+   "t": 119.629,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.9,
+   "duration": 0.244,
+   "colour": "#f6ea0f"
+  },
+  {
+   "t": 120.117,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#aef611"
+  },
+  {
+   "t": 120.581,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#c6f611"
+  },
+  {
+   "t": 121.046,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#d7f610"
+  },
+  {
+   "t": 121.51,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.88,
+   "duration": 0.232,
+   "colour": "#d2f610"
+  },
+  {
+   "t": 121.974,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.88,
+   "duration": 0.244,
+   "colour": "#f6e70f"
+  },
+  {
+   "t": 122.462,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#f6ec0e"
+  },
+  {
+   "t": 122.926,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#d0f60e"
+  },
+  {
+   "t": 123.391,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#c3f611"
+  },
+  {
+   "t": 123.855,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#b6f612"
+  },
+  {
+   "t": 124.32,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.244,
+   "colour": "#c2f612"
+  },
+  {
+   "t": 124.807,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#bff610"
+  },
+  {
+   "t": 125.272,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#80f615"
+  },
+  {
+   "t": 125.736,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.88,
+   "duration": 0.232,
+   "colour": "#72f616"
+  },
+  {
+   "t": 126.2,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#b7f611"
+  },
+  {
+   "t": 126.665,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#caf60f"
+  },
+  {
+   "t": 127.129,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#9ef616"
+  },
+  {
+   "t": 127.594,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.93,
+   "duration": 0.244,
+   "colour": "#56f619"
+  },
+  {
+   "t": 128.081,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#3bf71b"
+  },
+  {
+   "t": 128.546,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#37f61c"
+  },
+  {
+   "t": 129.01,
+   "type": "pulse",
+   "section": "Drop 2",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#72f61d"
+  },
+  {
+   "t": 129.474,
+   "type": "look",
+   "section": "Buildup 3",
+   "colour": "#ffd000",
+   "intensity": 0.6,
+   "duration": 15.023
+  },
+  {
+   "t": 129.474,
+   "type": "strobe",
+   "section": "Buildup 3",
+   "duration": 15.023,
+   "rate_start_hz": 1.07,
+   "rate_end_hz": 16.0,
+   "intensity_start": 0.3,
+   "intensity_end": 1.0,
+   "curve": "exponential"
+  },
+  {
+   "t": 143.081,
+   "type": "blackout",
+   "section": "Drop 3",
+   "duration": 1.416
+  },
+  {
+   "t": 144.498,
+   "type": "look",
+   "section": "Drop 3",
+   "colour": "#ff2040",
+   "intensity": 0.93,
+   "duration": 30.465
+  },
+  {
+   "t": 144.498,
+   "type": "hit",
+   "section": "Drop 3",
+   "intensity": 1.0,
+   "duration": 0.25,
+   "colour": "#ffffff"
+  },
+  {
+   "t": 144.962,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.88,
+   "duration": 0.232,
+   "colour": "#2df61a"
+  },
+  {
+   "t": 145.427,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.85,
+   "duration": 0.232,
+   "colour": "#24f61c"
+  },
+  {
+   "t": 145.891,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.81,
+   "duration": 0.232,
+   "colour": "#34f61c"
+  },
+  {
+   "t": 146.355,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.81,
+   "duration": 0.232,
+   "colour": "#3ff61a"
+  },
+  {
+   "t": 146.82,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.8,
+   "duration": 0.244,
+   "colour": "#3bf61a"
+  },
+  {
+   "t": 147.307,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.8,
+   "duration": 0.232,
+   "colour": "#39f61a"
+  },
+  {
+   "t": 147.772,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.82,
+   "duration": 0.232,
+   "colour": "#44f61c"
+  },
+  {
+   "t": 148.236,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.85,
+   "duration": 0.232,
+   "colour": "#49f61c"
+  },
+  {
+   "t": 148.701,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#25f61c"
+  },
+  {
+   "t": 149.165,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.83,
+   "duration": 0.244,
+   "colour": "#27f61d"
+  },
+  {
+   "t": 149.653,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.8,
+   "duration": 0.232,
+   "colour": "#34f61c"
+  },
+  {
+   "t": 150.117,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.83,
+   "duration": 0.232,
+   "colour": "#2ff61c"
+  },
+  {
+   "t": 150.581,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.82,
+   "duration": 0.232,
+   "colour": "#30f61d"
+  },
+  {
+   "t": 151.046,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.83,
+   "duration": 0.232,
+   "colour": "#28f61d"
+  },
+  {
+   "t": 151.51,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.84,
+   "duration": 0.244,
+   "colour": "#21f623"
+  },
+  {
+   "t": 151.998,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.85,
+   "duration": 0.232,
+   "colour": "#20f630"
+  },
+  {
+   "t": 152.462,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#22f663"
+  },
+  {
+   "t": 152.927,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.84,
+   "duration": 0.232,
+   "colour": "#24f778"
+  },
+  {
+   "t": 153.391,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.81,
+   "duration": 0.232,
+   "colour": "#21f656"
+  },
+  {
+   "t": 153.855,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.82,
+   "duration": 0.232,
+   "colour": "#21f668"
+  },
+  {
+   "t": 154.32,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.79,
+   "duration": 0.244,
+   "colour": "#21f687"
+  },
+  {
+   "t": 154.807,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.82,
+   "duration": 0.232,
+   "colour": "#21f68d"
+  },
+  {
+   "t": 155.272,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.81,
+   "duration": 0.232,
+   "colour": "#25f6d4"
+  },
+  {
+   "t": 155.736,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.83,
+   "duration": 0.232,
+   "colour": "#24f6e1"
+  },
+  {
+   "t": 156.201,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.87,
+   "duration": 0.244,
+   "colour": "#25dbf6"
+  },
+  {
+   "t": 156.688,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#2998f7"
+  },
+  {
+   "t": 157.153,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.81,
+   "duration": 0.232,
+   "colour": "#27a7f7"
+  },
+  {
+   "t": 157.617,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.85,
+   "duration": 0.232,
+   "colour": "#26b7f7"
+  },
+  {
+   "t": 158.081,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.84,
+   "duration": 0.232,
+   "colour": "#26c3f6"
+  },
+  {
+   "t": 158.546,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.83,
+   "duration": 0.232,
+   "colour": "#28a9f6"
+  },
+  {
+   "t": 159.01,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.85,
+   "duration": 0.244,
+   "colour": "#2b51f7"
+  },
+  {
+   "t": 159.498,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#2a51f7"
+  },
+  {
+   "t": 159.962,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#29aef7"
+  },
+  {
+   "t": 160.427,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#2b54f7"
+  },
+  {
+   "t": 160.891,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.88,
+   "duration": 0.232,
+   "colour": "#2b53f7"
+  },
+  {
+   "t": 161.355,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#2b55f7"
+  },
+  {
+   "t": 161.82,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.82,
+   "duration": 0.244,
+   "colour": "#2b51f7"
+  },
+  {
+   "t": 162.307,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#2950f7"
+  },
+  {
+   "t": 162.772,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#2c53f7"
+  },
+  {
+   "t": 163.236,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#2c54f7"
+  },
+  {
+   "t": 163.701,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#2b55f7"
+  },
+  {
+   "t": 164.165,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.87,
+   "duration": 0.244,
+   "colour": "#2b53f7"
+  },
+  {
+   "t": 164.653,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#2a55f7"
+  },
+  {
+   "t": 165.117,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#2a54f7"
+  },
+  {
+   "t": 165.581,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.83,
+   "duration": 0.232,
+   "colour": "#2a52f7"
+  },
+  {
+   "t": 166.046,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#2950f7"
+  },
+  {
+   "t": 166.51,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.9,
+   "duration": 0.244,
+   "colour": "#2b52f7"
+  },
+  {
+   "t": 166.998,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#2c55f7"
+  },
+  {
+   "t": 167.462,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#2b55f7"
+  },
+  {
+   "t": 167.927,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#2b55f7"
+  },
+  {
+   "t": 168.391,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#2b53f7"
+  },
+  {
+   "t": 168.856,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#2a56f7"
+  },
+  {
+   "t": 169.32,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.85,
+   "duration": 0.244,
+   "colour": "#2b51f7"
+  },
+  {
+   "t": 169.808,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#2b52f7"
+  },
+  {
+   "t": 170.272,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.88,
+   "duration": 0.232,
+   "colour": "#2d55f7"
+  },
+  {
+   "t": 170.736,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#2c54f7"
+  },
+  {
+   "t": 171.201,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#2b55f7"
+  },
+  {
+   "t": 171.665,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.88,
+   "duration": 0.232,
+   "colour": "#2b53f7"
+  },
+  {
+   "t": 172.13,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.87,
+   "duration": 0.244,
+   "colour": "#2a54f7"
+  },
+  {
+   "t": 172.617,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#2a55f7"
+  },
+  {
+   "t": 173.082,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.83,
+   "duration": 0.232,
+   "colour": "#2b52f7"
+  },
+  {
+   "t": 173.546,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#2950f7"
+  },
+  {
+   "t": 174.01,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#2b52f7"
+  },
+  {
+   "t": 174.475,
+   "type": "pulse",
+   "section": "Drop 3",
+   "intensity": 0.9,
+   "duration": 0.244,
+   "colour": "#2ac4f7"
+  },
+  {
+   "t": 174.962,
+   "type": "look",
+   "section": "Buildup 4",
+   "colour": "#ffd000",
+   "intensity": 0.89,
+   "duration": 15.929
+  },
+  {
+   "t": 174.962,
+   "type": "strobe",
+   "section": "Buildup 4",
+   "duration": 15.929,
+   "rate_start_hz": 1.07,
+   "rate_end_hz": 16.0,
+   "intensity_start": 0.3,
+   "intensity_end": 1.0,
+   "curve": "exponential"
+  },
+  {
+   "t": 189.939,
+   "type": "blackout",
+   "section": "Drop 4",
+   "duration": 0.952
+  },
+  {
+   "t": 190.891,
+   "type": "look",
+   "section": "Drop 4",
+   "colour": "#ff2040",
+   "intensity": 1.0,
+   "duration": 30.697
+  },
+  {
+   "t": 190.891,
+   "type": "hit",
+   "section": "Drop 4",
+   "intensity": 1.0,
+   "duration": 0.25,
+   "colour": "#ffffff"
+  },
+  {
+   "t": 191.356,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.94,
+   "duration": 0.232,
+   "colour": "#1b49f6"
+  },
+  {
+   "t": 191.82,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#26ecf8"
+  },
+  {
+   "t": 192.284,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#28dcf8"
+  },
+  {
+   "t": 192.749,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.97,
+   "duration": 0.244,
+   "colour": "#2ba3f7"
+  },
+  {
+   "t": 193.236,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#28f8f0"
+  },
+  {
+   "t": 193.701,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#26f8ec"
+  },
+  {
+   "t": 194.165,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#27f8f8"
+  },
+  {
+   "t": 194.63,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.244,
+   "colour": "#27f8f1"
+  },
+  {
+   "t": 195.117,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#26f8f8"
+  },
+  {
+   "t": 195.582,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#27f5f8"
+  },
+  {
+   "t": 196.046,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#28ddf8"
+  },
+  {
+   "t": 196.51,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.91,
+   "duration": 0.244,
+   "colour": "#2a57f8"
+  },
+  {
+   "t": 196.998,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.244,
+   "colour": "#2a58f8"
+  },
+  {
+   "t": 197.486,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.92,
+   "duration": 0.244,
+   "colour": "#2959f8"
+  },
+  {
+   "t": 197.973,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.92,
+   "duration": 0.256,
+   "colour": "#2958f8"
+  },
+  {
+   "t": 198.484,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.95,
+   "duration": 0.244,
+   "colour": "#23f8c8"
+  },
+  {
+   "t": 198.972,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.96,
+   "duration": 0.256,
+   "colour": "#295af8"
+  },
+  {
+   "t": 199.483,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.94,
+   "duration": 0.256,
+   "colour": "#26f8e8"
+  },
+  {
+   "t": 199.993,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.92,
+   "duration": 0.244,
+   "colour": "#2d59f8"
+  },
+  {
+   "t": 200.481,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.96,
+   "duration": 0.244,
+   "colour": "#2acbf7"
+  },
+  {
+   "t": 200.969,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#27f8f2"
+  },
+  {
+   "t": 201.433,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.244,
+   "colour": "#25f8e6"
+  },
+  {
+   "t": 201.921,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#28e6f8"
+  },
+  {
+   "t": 202.385,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#26f8f6"
+  },
+  {
+   "t": 202.85,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#28ecf8"
+  },
+  {
+   "t": 203.314,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.244,
+   "colour": "#27f1f8"
+  },
+  {
+   "t": 203.802,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.86,
+   "duration": 0.232,
+   "colour": "#2ac1f7"
+  },
+  {
+   "t": 204.266,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.83,
+   "duration": 0.232,
+   "colour": "#28baf7"
+  },
+  {
+   "t": 204.73,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.76,
+   "duration": 0.232,
+   "colour": "#2799f7"
+  },
+  {
+   "t": 205.195,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.73,
+   "duration": 0.232,
+   "colour": "#23b2f7"
+  },
+  {
+   "t": 205.659,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.81,
+   "duration": 0.232,
+   "colour": "#2388f7"
+  },
+  {
+   "t": 206.124,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.244,
+   "colour": "#22f7e7"
+  },
+  {
+   "t": 206.611,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.95,
+   "duration": 0.232,
+   "colour": "#23f881"
+  },
+  {
+   "t": 207.076,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.96,
+   "duration": 0.232,
+   "colour": "#23f857"
+  },
+  {
+   "t": 207.54,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#27f8e0"
+  },
+  {
+   "t": 208.004,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.97,
+   "duration": 0.232,
+   "colour": "#23f844"
+  },
+  {
+   "t": 208.469,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#21f828"
+  },
+  {
+   "t": 208.933,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.244,
+   "colour": "#2df820"
+  },
+  {
+   "t": 209.421,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#35f820"
+  },
+  {
+   "t": 209.885,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#44f81f"
+  },
+  {
+   "t": 210.35,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#62f71f"
+  },
+  {
+   "t": 210.814,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.94,
+   "duration": 0.244,
+   "colour": "#6df81d"
+  },
+  {
+   "t": 211.302,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.87,
+   "duration": 0.232,
+   "colour": "#6ff71e"
+  },
+  {
+   "t": 211.766,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#62f71c"
+  },
+  {
+   "t": 212.23,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#1df740"
+  },
+  {
+   "t": 212.695,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#87f71a"
+  },
+  {
+   "t": 213.159,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.94,
+   "duration": 0.232,
+   "colour": "#93f719"
+  },
+  {
+   "t": 213.624,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.96,
+   "duration": 0.232,
+   "colour": "#a0f818"
+  },
+  {
+   "t": 214.088,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.95,
+   "duration": 0.232,
+   "colour": "#aaf718"
+  },
+  {
+   "t": 214.552,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.95,
+   "duration": 0.244,
+   "colour": "#aff717"
+  },
+  {
+   "t": 215.04,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.91,
+   "duration": 0.232,
+   "colour": "#38f71a"
+  },
+  {
+   "t": 215.504,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.96,
+   "duration": 0.232,
+   "colour": "#aff717"
+  },
+  {
+   "t": 215.969,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.244,
+   "colour": "#baf716"
+  },
+  {
+   "t": 216.456,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#b4f816"
+  },
+  {
+   "t": 216.921,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.93,
+   "duration": 0.232,
+   "colour": "#b9f715"
+  },
+  {
+   "t": 217.385,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#bcf815"
+  },
+  {
+   "t": 217.85,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.9,
+   "duration": 0.232,
+   "colour": "#a9f716"
+  },
+  {
+   "t": 218.314,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.91,
+   "duration": 0.244,
+   "colour": "#9af718"
+  },
+  {
+   "t": 218.802,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.83,
+   "duration": 0.232,
+   "colour": "#92f719"
+  },
+  {
+   "t": 219.266,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#9bf716"
+  },
+  {
+   "t": 219.73,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.92,
+   "duration": 0.232,
+   "colour": "#b0f715"
+  },
+  {
+   "t": 220.195,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.94,
+   "duration": 0.232,
+   "colour": "#a7f717"
+  },
+  {
+   "t": 220.659,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.95,
+   "duration": 0.232,
+   "colour": "#99f71a"
+  },
+  {
+   "t": 221.124,
+   "type": "pulse",
+   "section": "Drop 4",
+   "intensity": 0.89,
+   "duration": 0.232,
+   "colour": "#97f71a"
+  },
+  {
+   "t": 221.588,
+   "type": "look",
+   "section": "Outro",
+   "colour": "#8040ff",
+   "intensity": 0.33,
+   "duration": 14.721
+  },
+  {
+   "t": 221.588,
+   "type": "fade",
+   "section": "Outro",
+   "duration": 14.721,
+   "from": 0.33,
+   "to": 0.0
+  }
+ ],
+ "palette": {
+  "family": "gold",
+  "home": "#32b338",
+  "weave": {
+   "left": "#c6ad0b",
+   "main": "#0adf14",
+   "right": "#0a28e9"
+  },
+  "source": "yamnet_mood",
+  "palette": "auto",
+  "level_baked": false
+ }
+}

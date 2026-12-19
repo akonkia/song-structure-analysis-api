@@ -1,0 +1,38 @@
+TITLE: Elektronomia - Sky High
+FCM: NON-DROP FRAME
+
+001  001      V     C        01:00:00:00 01:00:00:01 01:00:00:00 01:00:00:01
+ |C:ResolveColorBlue |M:Intro |D:372
+
+002  001      V     C        01:00:14:22 01:00:14:23 01:00:14:22 01:00:14:23
+ |C:ResolveColorGreen |M:Groove - Bass in |D:387
+
+003  001      V     C        01:00:30:09 01:00:30:10 01:00:30:09 01:00:30:10
+ |C:ResolveColorYellow |M:Buildup 1 |D:410
+
+004  001      V     C        01:00:46:19 01:00:46:20 01:00:46:19 01:00:46:20
+ |C:ResolveColorRed |M:Drop 1 |D:763
+
+005  001      V     C        01:01:17:07 01:01:17:08 01:01:17:07 01:01:17:08
+ |C:ResolveColorCyan |M:Breakdown |D:192
+
+006  001      V     C        01:01:24:23 01:01:24:24 01:01:24:23 01:01:24:24
+ |C:ResolveColorYellow |M:Buildup 2 |D:363
+
+007  001      V     C        01:01:39:12 01:01:39:13 01:01:39:12 01:01:39:13
+ |C:ResolveColorRed |M:Drop 2 |D:750
+
+008  001      V     C        01:02:09:12 01:02:09:13 01:02:09:12 01:02:09:13
+ |C:ResolveColorYellow |M:Buildup 3 |D:376
+
+009  001      V     C        01:02:24:12 01:02:24:13 01:02:24:12 01:02:24:13
+ |C:ResolveColorRed |M:Drop 3 |D:762
+
+010  001      V     C        01:02:54:24 01:02:55:00 01:02:54:24 01:02:55:00
+ |C:ResolveColorYellow |M:Buildup 4 |D:398
+
+011  001      V     C        01:03:10:22 01:03:10:23 01:03:10:22 01:03:10:23
+ |C:ResolveColorRed |M:Drop 4 |D:767
+
+012  001      V     C        01:03:41:15 01:03:41:16 01:03:41:15 01:03:41:16
+ |C:ResolveColorPurple |M:Outro |D:368

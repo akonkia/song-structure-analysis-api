@@ -1,0 +1,537 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Song Structure Analysis",
+    "version": "17c",
+    "description": "Beats, bars, sections (intro/buildup/drop/breakdown/groove/pause/outro), drop events and vocal segments (beta) from audio, in Spotify audio-analysis shape, plus DaVinci Resolve EDL, Audacity labels, YouTube chapters, CSV and light cues. Audio analysis uses Essentia (AGPL-3.0); the source of the Essentia build this service runs is at /source. Privacy: uploaded audio and its result are deleted 1 hour after upload (audio still waiting for analysis stays until analysed), or at once with DELETE meta.retention.delete_url.",
+    "termsOfService": "https://gryphome.eu/analysis/terms"
+  },
+  "paths": {
+    "/v1/analyze": {
+      "post": {
+        "summary": "Analyse a song",
+        "parameters": [
+          {
+            "name": "formats",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "comma list of: edl, csv, audacity, youtube, lights, lights_csv, colours, midi"
+          },
+          {
+            "name": "fps",
+            "in": "query",
+            "schema": {
+              "type": "number",
+              "default": 25
+            },
+            "description": "timeline fps for EDL/CSV timecodes"
+          },
+          {
+            "name": "curve",
+            "in": "query",
+            "schema": {
+              "type": "boolean",
+              "default": true
+            },
+            "description": "include the per-beat energy curve and beat colours"
+          },
+          {
+            "name": "palette",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "gold",
+                "teal",
+                "blue",
+                "violet",
+                "plum",
+                "red"
+              ],
+              "default": "auto"
+            },
+            "description": "palette of the beat colours (colours and light-cue exports): auto = picked by the track's mood; or a fixed one: gold, teal, blue, violet, plum, red"
+          },
+          {
+            "name": "level",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "separate",
+                "baked"
+              ],
+              "default": "separate"
+            },
+            "description": "brightness of the beat colours: separate = a level (and white) per beat next to the colours, for a dimmer channel; baked = multiplied into the RGB"
+          },
+          {
+            "name": "music_type",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "electronic",
+                "song",
+                "instrumental",
+                "spoken"
+              ],
+              "default": "auto"
+            },
+            "description": "how to name the sections (`part`): auto = the detected kind of music; or force one: electronic (drop, buildup\u2026), song (verse, pre-chorus, chorus, bridge\u2026), instrumental (theme, rise, climax, quiet passage), spoken (speech)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                },
+                "required": [
+                  "file"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "structure.v1 (Spotify audio-analysis compatible)"
+          },
+          "202": {
+            "description": "queued: the upload waits on disk for the analyser; poll job.status_url (GET /v1/jobs/{id})"
+          },
+          "401": {
+            "description": "missing or wrong API key"
+          },
+          "429": {
+            "description": "free daily analysis already used (no key)"
+          },
+          "413": {
+            "description": "upload or duration over the limit"
+          },
+          "415": {
+            "description": "unsupported file type"
+          },
+          "503": {
+            "description": "queue full; retry after Retry-After"
+          }
+        },
+        "operationId": "analyze"
+      }
+    },
+    "/v1/jobs/{id}": {
+      "get": {
+        "summary": "Status of a queued analysis; the result once done (no key needed)",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{32}$"
+            }
+          },
+          {
+            "name": "formats",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "fps",
+            "in": "query",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "palette",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "gold",
+                "teal",
+                "blue",
+                "violet",
+                "plum",
+                "red"
+              ],
+              "default": "auto"
+            },
+            "description": "palette of the beat colours (colours and light-cue exports): auto = picked by the track's mood; or a fixed one: gold, teal, blue, violet, plum, red"
+          },
+          {
+            "name": "level",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "separate",
+                "baked"
+              ],
+              "default": "separate"
+            },
+            "description": "brightness of the beat colours: separate = a level (and white) per beat next to the colours, for a dimmer channel; baked = multiplied into the RGB"
+          },
+          {
+            "name": "music_type",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "electronic",
+                "song",
+                "instrumental",
+                "spoken"
+              ],
+              "default": "auto"
+            },
+            "description": "how to name the sections (`part`): auto = the detected kind of music; or force one: electronic (drop, buildup\u2026), song (verse, pre-chorus, chorus, bridge\u2026), instrumental (theme, rise, climax, quiet passage), spoken (speech)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "done: structure.v1, as /v1/analyze"
+          },
+          "202": {
+            "description": "queued or running; job.position"
+          },
+          "404": {
+            "description": "no such job"
+          }
+        },
+        "operationId": "getJob"
+      },
+      "delete": {
+        "summary": "Delete the uploaded audio and its result now (otherwise after 1 hour)",
+        "description": "Queued: the audio is deleted and never analysed (a free try is given back). Running: audio and result are deleted when it ends (202). Done: audio and result are deleted.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{32}$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "deleted"
+          },
+          "202": {
+            "description": "running; deleted when it ends"
+          },
+          "404": {
+            "description": "no such job"
+          }
+        },
+        "operationId": "deleteJob"
+      }
+    },
+    "/v1/results/{id}": {
+      "get": {
+        "summary": "A stored result again, e.g. with another palette or other formats (no key)",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          },
+          {
+            "name": "formats",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "fps",
+            "in": "query",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "palette",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "gold",
+                "teal",
+                "blue",
+                "violet",
+                "plum",
+                "red"
+              ],
+              "default": "auto"
+            },
+            "description": "palette of the beat colours (colours and light-cue exports): auto = picked by the track's mood; or a fixed one: gold, teal, blue, violet, plum, red"
+          },
+          {
+            "name": "level",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "separate",
+                "baked"
+              ],
+              "default": "separate"
+            },
+            "description": "brightness of the beat colours: separate = a level (and white) per beat next to the colours, for a dimmer channel; baked = multiplied into the RGB"
+          },
+          {
+            "name": "music_type",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "electronic",
+                "song",
+                "instrumental",
+                "spoken"
+              ],
+              "default": "auto"
+            },
+            "description": "how to name the sections (`part`): auto = the detected kind of music; or force one: electronic (drop, buildup\u2026), song (verse, pre-chorus, chorus, bridge\u2026), instrumental (theme, rise, climax, quiet passage), spoken (speech)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "structure.v1"
+          },
+          "404": {
+            "description": "deleted or expired"
+          }
+        },
+        "operationId": "getResult"
+      },
+      "delete": {
+        "summary": "Delete a stored result now (otherwise after 1 hour)",
+        "description": "A result and its frame data (numbers, not audio) are cached for 1 hour, so a repeat upload of the same file within the hour is answered at once; this deletes them sooner. The id is meta.retention.result_id. No key needed.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "deleted"
+          },
+          "404": {
+            "description": "no stored result (already deleted or expired)"
+          }
+        },
+        "operationId": "deleteResult"
+      }
+    },
+    "/v1/examples": {
+      "get": {
+        "summary": "List example results (no key needed)",
+        "responses": {
+          "200": {
+            "description": "ok"
+          }
+        },
+        "operationId": "listExamples"
+      }
+    },
+    "/v1/examples/{id}": {
+      "get": {
+        "summary": "Result of a pre-analysed example track (no key needed)",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "formats",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            },
+            "description": "comma list of: edl, csv, audacity, youtube, lights, lights_csv, colours, midi, or all"
+          },
+          {
+            "name": "fps",
+            "in": "query",
+            "schema": {
+              "type": "number",
+              "default": 25
+            }
+          },
+          {
+            "name": "palette",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "gold",
+                "teal",
+                "blue",
+                "violet",
+                "plum",
+                "red"
+              ],
+              "default": "auto"
+            },
+            "description": "palette of the beat colours (colours and light-cue exports): auto = picked by the track's mood; or a fixed one: gold, teal, blue, violet, plum, red"
+          },
+          {
+            "name": "level",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "separate",
+                "baked"
+              ],
+              "default": "separate"
+            },
+            "description": "brightness of the beat colours: separate = a level (and white) per beat next to the colours, for a dimmer channel; baked = multiplied into the RGB"
+          },
+          {
+            "name": "music_type",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "electronic",
+                "song",
+                "instrumental",
+                "spoken"
+              ],
+              "default": "auto"
+            },
+            "description": "how to name the sections (`part`): auto = the detected kind of music; or force one: electronic (drop, buildup\u2026), song (verse, pre-chorus, chorus, bridge\u2026), instrumental (theme, rise, climax, quiet passage), spoken (speech)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "structure.v1, same shape as /v1/analyze"
+          },
+          "404": {
+            "description": "no such example"
+          }
+        },
+        "operationId": "getExample"
+      }
+    },
+    "/v1/formats": {
+      "get": {
+        "summary": "List export formats",
+        "responses": {
+          "200": {
+            "description": "ok"
+          }
+        },
+        "operationId": "listFormats"
+      }
+    },
+    "/v1/health": {
+      "get": {
+        "summary": "Health check",
+        "responses": {
+          "200": {
+            "description": "ok"
+          }
+        },
+        "operationId": "health"
+      }
+    },
+    "/v1/feedback": {
+      "post": {
+        "operationId": "sendFeedback",
+        "summary": "Send a suggestion, bug report or question",
+        "description": "Read by the developer; not public. Up to 5 messages a day. The optional email is only for a reply.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "message"
+                ],
+                "properties": {
+                  "message": {
+                    "type": "string",
+                    "maxLength": 4000,
+                    "example": "Please add a Premiere Pro marker export"
+                  },
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "suggestion",
+                      "bug",
+                      "question",
+                      "other"
+                    ],
+                    "default": "suggestion"
+                  },
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "received"
+          },
+          "400": {
+            "description": "missing or invalid field"
+          },
+          "429": {
+            "description": "daily limit reached"
+          }
+        }
+      }
+    }
+  },
+  "servers": [
+    {
+      "url": "https://gryphome.eu/analysis"
+    }
+  ]
+}
