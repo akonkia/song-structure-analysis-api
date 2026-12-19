@@ -22,6 +22,7 @@ markers straight to DaVinci Resolve, Audacity, YouTube chapters, light cues or M
 | 🤖 **AI agents** | https://gryphome.eu/analysis/mcp — one-line MCP install for Claude, Cursor and others |
 | 📄 **Docs** | [Response format](docs/response-format.md) · [Moving from Spotify](docs/spotify-migration.md) · [OpenAPI spec](openapi.json) |
 | 🎵 **Results** | [Three real analyses with every export](sample-results/) |
+| 📚 **Guides** | [Spotify's audio analysis is closed](https://gryphome.eu/analysis/guides/spotify-audio-analysis-closed) · [Alternatives compared](https://gryphome.eu/analysis/guides/spotify-audio-analysis-alternatives) · [Find the drop](https://gryphome.eu/analysis/guides/find-the-drop-in-a-song) · [All guides](https://gryphome.eu/analysis/guides/) |
 | 🎬 **Videos** | [NIKAVOX on YouTube](https://www.youtube.com/@NIKAVOX): physics simulations driven by the analysis |
 
 This repository has **usage examples, real results and the MCP adapter**. The
@@ -103,6 +104,8 @@ in `exports`. Each sample-results folder has every one:
 | `midi` | `cues.mid` | MIDI cues for controllers and lighting desks |
 
 ## Coming from Spotify's audio analysis?
+
+Background and options: [what changed at Spotify](https://gryphome.eu/analysis/guides/spotify-audio-analysis-closed) and [how the alternatives compare](https://gryphome.eu/analysis/guides/spotify-audio-analysis-alternatives).
 
 Spotify closed its Audio Analysis endpoint to new apps in late 2024. This API
 returns the same core fields with the same names (`track`, `bars`, `beats`,
