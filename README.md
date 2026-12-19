@@ -15,7 +15,7 @@ markers straight to DaVinci Resolve, Audacity, YouTube chapters, light cues or M
 
 ![Analysis of Elektronomia – Sky High: sections, drops and energy curve](images/result-sky-high.jpg)
 
-| | |
+| Where | Link |
 |---|---|
 | 🌐 **Website** | https://gryphome.eu/analysis/ — upload a track, one free analysis a day, no sign-up |
 | 🔑 **API** | https://rapidapi.com/AkonkiaAutomata/api/song-structure-analysis — free plan with 30 analyses a month |
