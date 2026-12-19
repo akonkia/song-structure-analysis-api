@@ -21,6 +21,7 @@ markers straight to DaVinci Resolve, Audacity, YouTube chapters, light cues or M
 | 🔑 **API** | https://rapidapi.com/AkonkiaAutomata/api/song-structure-analysis — free plan with 30 analyses a month |
 | 🤖 **AI agents** | https://gryphome.eu/analysis/mcp — one-line MCP install for Claude, Cursor and others |
 | 📄 **Docs** | [Response format](docs/response-format.md) · [Moving from Spotify](docs/spotify-migration.md) · [OpenAPI spec](openapi.json) |
+| 📝 **Changelog** | https://gryphome.eu/analysis/changelog — every API and analyser version, with the versioning policy |
 | 🎵 **Results** | [Three real analyses with every export](sample-results/) |
 | 📚 **Guides** | [Spotify's audio analysis is closed](https://gryphome.eu/analysis/guides/spotify-audio-analysis-closed) · [Alternatives compared](https://gryphome.eu/analysis/guides/spotify-audio-analysis-alternatives) · [Find the drop](https://gryphome.eu/analysis/guides/find-the-drop-in-a-song) · [All guides](https://gryphome.eu/analysis/guides/) |
 | 🎬 **Videos** | [NIKAVOX on YouTube](https://www.youtube.com/@NIKAVOX): physics simulations driven by the analysis |
