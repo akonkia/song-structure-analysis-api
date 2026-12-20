@@ -44,7 +44,8 @@ or, without uv:
 Environment:
     MUSIC_API_URL        default https://gryphome.eu/analysis
     MUSIC_API_KEY        your key (sent as X-API-Key). Without one the API's
-                         free tier applies: one analysis per day.
+                         free tier applies: one analysis per day; when it is used up the
+                         tools say how to get a free RapidAPI key.
     MUSIC_API_KEY_FILE   file holding the key on its first line, used when
                          MUSIC_API_KEY is unset (default ~/.config/music-analysis/api-key)
     RAPIDAPI_HOST        set when the key is a RapidAPI key: the key is then
@@ -119,14 +120,63 @@ def _headers() -> dict:
     return {"X-API-Key": key}
 
 
-def _error(resp: httpx.Response) -> ToolError:
+PLANS_URL = "https://rapidapi.com/AkonkiaAutomata/api/song-structure-analysis"
+SETUP_URL = "https://gryphome.eu/analysis/mcp"
+RAPID = "song-structure-analysis.p.rapidapi.com"
+GET_KEY = (
+    "Free key: subscribe to the Basic plan on RapidAPI ($0, 30 analyses a month) at %s, "
+    "then copy your X-RapidAPI-Key. Paid: Pro, $9 a month for 100 analyses, then $0.10 each.\n"
+    "Setup: in this MCP server's settings set MUSIC_API_KEY=<your key>, "
+    "MUSIC_API_URL=https://%s and RAPIDAPI_HOST=%s, then restart the client. "
+    "Step-by-step: %s" % (PLANS_URL, RAPID, RAPID, SETUP_URL))
+TELL_USER = "\n(Show this message to the user. Retrying now will fail the same way.)"
+
+
+def _wait(resp: httpx.Response) -> str:
     try:
-        err = resp.json().get("error") or {}
-        msg = err.get("message") or resp.reason_phrase
+        s = int(float(resp.headers.get("Retry-After") or 0))
     except ValueError:
-        msg = resp.reason_phrase
+        s = 0
+    if s <= 0:
+        return "at 00:00 UTC"
+    return "at 00:00 UTC, in %d h %02d min" % (s // 3600, s % 3600 // 60)
+
+
+def _error(resp: httpx.Response) -> ToolError:
+    code, msg = "", resp.reason_phrase
+    try:
+        body = resp.json()
+        err = body.get("error") if isinstance(body.get("error"), dict) else {}
+        code = err.get("code") or ""
+        # Our API answers {"error": {...}}; RapidAPI's gateway answers {"message": "..."}.
+        msg = err.get("message") or body.get("message") or msg
+    except (ValueError, AttributeError):
+        pass
+    low = msg.lower()
+    if code in ("free_limit", "free_exhausted"):
+        what = ("The free try without a key (1 analysis a day) is used up."
+                if code == "free_limit" else
+                "Today's free analyses without a key are all used up.")
+        return ToolError("Free analysis limit reached. %s It resets %s.\n%s%s"
+                         % (what, _wait(resp), GET_KEY, TELL_USER))
+    if RAPIDAPI_HOST and resp.status_code == 429 and "quota" in low:
+        return ToolError(
+            "Plan limit reached: this RapidAPI key has used its plan's analyses for this month "
+            "(Basic: 30 a month). It resets with the monthly quota. For more now, switch to Pro "
+            "($9 a month for 100 analyses, then $0.10 each) at %s; the key stays the same, "
+            "no setup change needed.\nRapidAPI said: %s%s" % (PLANS_URL, msg, TELL_USER))
+    if RAPIDAPI_HOST and resp.status_code == 403 and "not subscribed" in low:
+        return ToolError(
+            "This RapidAPI key is not subscribed to Song Structure Analysis yet. Subscribe to the "
+            "Basic plan ($0, 30 analyses a month) at %s with the same RapidAPI account, then try "
+            "again; no setup change needed.%s" % (PLANS_URL, TELL_USER))
     if resp.status_code == 401:
-        msg += " (put your key in %s, or the free try for today is used up)" % KEY_FILE
+        return ToolError("The API key was refused (%s). Check MUSIC_API_KEY (or %s)%s.\n%s%s"
+                         % (msg, KEY_FILE, "" if RAPIDAPI_HOST else
+                            "; a RapidAPI key also needs MUSIC_API_URL and RAPIDAPI_HOST",
+                            GET_KEY, TELL_USER))
+    if resp.status_code == 429:
+        return ToolError("analysis API 429: %s. Wait a minute and try again." % msg)
     return ToolError("analysis API %d: %s" % (resp.status_code, msg))
 
 

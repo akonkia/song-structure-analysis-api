@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "song-structure-mcp"
-version = "1.0.0"
+version = "1.0.1"
 description = "MCP server that gives AI agents ears: song sections, drops, beats, tempo and key from an audio file"
 readme = "README.md"
 license = "MIT"
