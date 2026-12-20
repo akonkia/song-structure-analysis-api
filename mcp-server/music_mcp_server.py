@@ -28,7 +28,8 @@
 # calls is governed by the terms at https://gryphome.eu/analysis/terms.
 """
 MCP server that gives AI agents "ears": wraps the Song Structure Analysis API
-(https://gryphome.eu/analysis/) as five tools.
+(https://gryphome.eu/analysis/) as seven tools: five that analyse an audio file,
+and two that look up released songs in the catalogue without any audio.
 
 Local use (stdio, Claude Desktop / Claude Code / Cursor). Each user runs it on
 their own machine with their own API key. With uv it needs no setup:
@@ -97,9 +98,11 @@ POLL_S = 5.0
 mcp = MCPServer(
     "music-analysis",
     instructions=(
-        "Song structure analysis for music the user has the right to use. Call analyze_track "
-        "first with a local audio file path (or a public URL); it returns a track_id for the "
-        "other tools. Times are seconds from the start of the file."),
+        "Song structure analysis for music the user has the right to use. For a released song's "
+        "tempo and key, try lookup_track (no audio needed). For the full structure of a file, call "
+        "analyze_track first with a local audio file path (or a public URL); it returns a track_id "
+        "for get_beats, find_moments, suggest_cut_points and section_at. Times are seconds from "
+        "the start of the file."),
 )
 
 # Results by track_id for the follow-up tools. The API deletes the uploaded
@@ -153,6 +156,11 @@ def _error(resp: httpx.Response) -> ToolError:
     except (ValueError, AttributeError):
         pass
     low = msg.lower()
+    if code == "free_limit" and ("lookups" in low or "searches" in low):
+        return ToolError("Free lookup limit reached: %s. It resets %s.\n%s%s"
+                         % (msg.split(" (")[0], _wait(resp), GET_KEY, TELL_USER))
+    if code == "plan_required":
+        return ToolError("%s. That needs a paid plan: Pro, $9 a month, at %s.%s" % (msg, PLANS_URL, TELL_USER))
     if code in ("free_limit", "free_exhausted"):
         what = ("The free try without a key (1 analysis a day) is used up."
                 if code == "free_limit" else
@@ -430,6 +438,56 @@ async def section_at(track_id: str, time_s: float) -> dict:
             "bar_in_section": max(1, bar), "bars_in_section": len(bars),
             "vocals": None if t["vocals"] is None else any(a <= time_s < b for a, b in t["vocals"]),
             "next_drop_s": r3(drops[0]) if drops else None}
+
+
+# ------------------------------------------------------ catalogue lookups
+
+async def _get(path: str, params: dict) -> httpx.Response:
+    async with httpx.AsyncClient(base_url=API_URL + "/", timeout=30, headers=_headers()) as client:
+        return await client.get(path, params=params)
+
+
+@mcp.tool()
+async def lookup_track(artist: str | None = None, title: str | None = None,
+                       isrc: str | None = None) -> dict:
+    """Tempo (BPM, with half and double time), key, mode, Camelot and duration
+    of a released song, instantly and without audio, from the catalogue of
+    songs we have analysed. Give artist and title (spelling and accents need
+    not be exact), or an ISRC. Paid plans also get confidences, measured LUFS,
+    sections, drops, mood and genre; a free plan's answer lists those under
+    'locked'. If the song is not in the catalogue, ask the user for the audio
+    file and call analyze_track instead."""
+    params = {k: v for k, v in (("artist", artist), ("title", title), ("isrc", isrc)) if v}
+    if not params.get("isrc") and not (params.get("artist") and params.get("title")):
+        raise ToolError("give artist and title, or isrc")
+    try:
+        resp = await _get("v1/lookup", params)
+    except httpx.HTTPError as exc:
+        raise ToolError("network error talking to %s: %s" % (API_URL, exc.__class__.__name__))
+    if resp.status_code == 404:
+        return {"found": False,
+                "message": "This song is not in the catalogue yet. With the audio file, analyze_track gives "
+                           "the full analysis (sections, drops, beats) in about a minute."}
+    if resp.status_code != 200:
+        raise _error(resp)
+    return dict(resp.json(), found=True)
+
+
+@mcp.tool()
+async def search_tracks(query: str, limit: int = 10) -> dict:
+    """Search the catalogue by words from the artist and title (accents
+    optional): up to 10 songs with BPM, key and Camelot. Use it to find the
+    exact song, or songs to mix with one another, then lookup_track for one
+    song's details."""
+    if len(query.strip()) < 2:
+        raise ToolError("query needs at least 2 characters")
+    try:
+        resp = await _get("v1/search", {"q": query.strip(), "limit": max(1, min(int(limit), 10))})
+    except httpx.HTTPError as exc:
+        raise ToolError("network error talking to %s: %s" % (API_URL, exc.__class__.__name__))
+    if resp.status_code != 200:
+        raise _error(resp)
+    return resp.json()
 
 
 def main():

@@ -17,6 +17,10 @@ your local audio files and sends them to the
 | `suggest_cut_points` | A cut list for a video edit, snapped to bar lines; can make a chosen clip start exactly on a drop. |
 | `section_at` | What is happening at a given second: section, bar within it, vocals, time to the next drop. |
 | `get_beats` | Beat or bar times, optionally within a time window. |
+| `lookup_track` | A released song's BPM (with half and double time), key, Camelot and duration from the catalogue, instantly and without audio: by artist and title (spelling and accents needn't be exact) or ISRC. Paid plans also get confidences, measured LUFS, sections, drops, mood and genre. |
+| `search_tracks` | Up to 10 catalogue songs matching some words, with BPM, key and Camelot: for finding the exact song, or songs that mix together. |
+
+Without a key you get one analysis and 20 lookups a day.
 
 ## Install
 
