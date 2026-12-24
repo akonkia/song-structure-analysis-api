@@ -2,37 +2,37 @@ TITLE: Elektronomia - Sky High
 FCM: NON-DROP FRAME
 
 001  001      V     C        01:00:00:00 01:00:00:01 01:00:00:00 01:00:00:01
- |C:ResolveColorBlue |M:Intro |D:372
+ |C:ResolveColorBlue |M:Intro |D:378
 
-002  001      V     C        01:00:14:22 01:00:14:23 01:00:14:22 01:00:14:23
- |C:ResolveColorGreen |M:Groove - Bass in |D:387
+002  001      V     C        01:00:15:03 01:00:15:04 01:00:15:03 01:00:15:04
+ |C:ResolveColorGreen |M:Groove - Bass in |D:375
 
-003  001      V     C        01:00:30:09 01:00:30:10 01:00:30:09 01:00:30:10
- |C:ResolveColorYellow |M:Buildup 1 |D:410
+003  001      V     C        01:00:30:03 01:00:30:04 01:00:30:03 01:00:30:04
+ |C:ResolveColorYellow |M:Buildup 1 |D:422
 
-004  001      V     C        01:00:46:19 01:00:46:20 01:00:46:19 01:00:46:20
- |C:ResolveColorRed |M:Drop 1 |D:763
+004  001      V     C        01:00:47:00 01:00:47:01 01:00:47:00 01:00:47:01
+ |C:ResolveColorRed |M:Drop 1 |D:750
 
-005  001      V     C        01:01:17:07 01:01:17:08 01:01:17:07 01:01:17:08
- |C:ResolveColorCyan |M:Breakdown |D:192
+005  001      V     C        01:01:17:00 01:01:17:01 01:01:17:00 01:01:17:01
+ |C:ResolveColorCyan |M:Breakdown |D:188
 
-006  001      V     C        01:01:24:23 01:01:24:24 01:01:24:23 01:01:24:24
- |C:ResolveColorYellow |M:Buildup 2 |D:363
+006  001      V     C        01:01:24:12 01:01:24:13 01:01:24:12 01:01:24:13
+ |C:ResolveColorYellow |M:Buildup 2 |D:375
 
 007  001      V     C        01:01:39:12 01:01:39:13 01:01:39:12 01:01:39:13
  |C:ResolveColorRed |M:Drop 2 |D:750
 
 008  001      V     C        01:02:09:12 01:02:09:13 01:02:09:12 01:02:09:13
- |C:ResolveColorYellow |M:Buildup 3 |D:376
+ |C:ResolveColorYellow |M:Buildup 3 |D:375
 
 009  001      V     C        01:02:24:12 01:02:24:13 01:02:24:12 01:02:24:13
- |C:ResolveColorRed |M:Drop 3 |D:762
+ |C:ResolveColorRed |M:Drop 3 |D:750
 
-010  001      V     C        01:02:54:24 01:02:55:00 01:02:54:24 01:02:55:00
- |C:ResolveColorYellow |M:Buildup 4 |D:398
+010  001      V     C        01:02:54:12 01:02:54:13 01:02:54:12 01:02:54:13
+ |C:ResolveColorYellow |M:Buildup 4 |D:422
 
-011  001      V     C        01:03:10:22 01:03:10:23 01:03:10:22 01:03:10:23
- |C:ResolveColorRed |M:Drop 4 |D:767
+011  001      V     C        01:03:11:09 01:03:11:10 01:03:11:09 01:03:11:10
+ |C:ResolveColorRed |M:Drop 4 |D:750
 
-012  001      V     C        01:03:41:15 01:03:41:16 01:03:41:15 01:03:41:16
- |C:ResolveColorPurple |M:Outro |D:368
+012  001      V     C        01:03:41:09 01:03:41:10 01:03:41:09 01:03:41:10
+ |C:ResolveColorPurple |M:Outro |D:374

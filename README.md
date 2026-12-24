@@ -71,21 +71,21 @@ A shortened result for *Elektronomia – Sky High* (the full one is in
 
 ```json
 {
-  "track": {"duration": 236.309, "tempo": 127.994, "tempo_confidence": 0.8, "key": 3, "mode": 1, "key_name": "Eb", "mode_name": "major", "camelot": "5B", "time_signature": 4, "loudness": -11.8, "num_drops": 4},
+  "track": {"duration": 236.309, "tempo": 127.998, "tempo_confidence": 0.8, "key": 0, "mode": 0, "key_name": "C", "mode_name": "minor", "camelot": "5A", "time_signature": 4, "loudness": -11.6, "num_drops": 4},
   "sections": [
-    {"start": 0.0, "duration": 14.861, "label": "intro", "energy": 0.465, "vocals": false},
-    {"start": 30.348, "duration": 16.393, "label": "buildup", "trend": "rising"},
-    {"start": 46.742, "duration": 30.534, "label": "drop", "energy": 0.869}
+    {"start": 0.0, "duration": 15.109, "label": "intro", "energy": 0.467, "vocals": false},
+    {"start": 30.109, "duration": 16.875, "label": "buildup", "trend": "rising"},
+    {"start": 46.984, "duration": 30.0, "label": "drop", "energy": 0.877}
   ],
-  "events": [ {"type": "drop", "start": 46.742, "strength": 0.97} ],
-  "bars":  [ {"start": 0.418, "duration": 1.811, "confidence": 0.8} ],
-  "beats": [ {"start": 0.418, "duration": 0.441, "confidence": 0.9} ]
+  "events": [ {"type": "drop", "start": 46.984, "strength": 0.97} ],
+  "bars":  [ {"start": 0.578, "duration": 1.875, "confidence": 0.8} ],
+  "beats": [ {"start": 0.578, "duration": 0.469, "confidence": 0.9} ]
 }
 ```
 
 | Track | Tempo | Key | Sections |
 |---|---|---|---|
-| [Elektronomia – Sky High](sample-results/elektronomia-sky-high/) | 128 BPM | Eb major (5B) | intro, groove, 4 × build-up → drop, breakdown, outro |
+| [Elektronomia – Sky High](sample-results/elektronomia-sky-high/) | 128 BPM | C minor (5A) | intro, groove, 4 × build-up → drop, breakdown, outro |
 | [Max Brhon – Humanity](sample-results/max-brhon-humanity/) | 110 BPM | F minor (4A) | intro, 2 × build-up → drop, breakdown, outro |
 | [NCT & Rienk – Freefall](sample-results/nct-rienk-freefall/) | 174 BPM | F# minor (11A) | intro, groove, drop, breakdowns, build-up, drop, outro |
 

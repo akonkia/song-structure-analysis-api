@@ -1,33 +1,33 @@
 kind,name,label,start_s,end_s,duration_s,timecode,bars,energy,loudness_db,trend,strength,vocals,vocal_share
-section,Intro,intro,0.000,14.861,14.861,00:00:00:00,8,0.465,-23.3,steady,,no,0.000
-section,Groove,groove,14.861,30.348,15.488,00:00:14:22,9,0.794,-11.4,steady,,no,0.000
-section,Buildup 1,buildup,30.348,46.742,16.393,00:00:30:09,9,0.718,-14.1,rising,,no,0.000
-section,Drop 1,drop,46.742,77.276,30.534,00:00:46:19,17,0.869,-8.7,steady,,no,0.000
-section,Breakdown,breakdown,77.276,84.939,7.663,00:01:17:07,4,0.253,-30.9,rising,,no,0.000
-section,Buildup 2,buildup,84.939,99.474,14.536,00:01:24:23,8,0.636,-17.1,steady,,no,0.000
-section,Drop 2,drop,99.474,129.474,30.000,00:01:39:12,16,0.844,-9.6,rising,,no,0.312
-section,Buildup 3,buildup,129.474,144.498,15.023,00:02:09:12,8,0.406,-25.4,steady,,no,0.220
-section,Drop 3,drop,144.498,174.962,30.465,00:02:24:12,17,0.790,-11.5,rising,,no,0.000
-section,Buildup 4,buildup,174.962,190.891,15.929,00:02:54:24,9,0.743,-13.2,steady,,no,0.236
-section,Drop 4,drop,190.891,221.588,30.697,00:03:10:22,17,0.877,-8.4,steady,,no,0.000
-section,Outro,outro,221.588,236.309,14.721,00:03:41:15,8,0.096,-36.5,falling,,no,0.000
-event,bass_in,bass_in,14.861,14.861,0.000,00:00:14:22,,,,,0.77,,
-event,buildup_start,buildup_start,30.348,46.742,16.394,00:00:30:09,,,,,,,
-event,pre_drop,pre_drop,45.349,46.742,1.393,00:00:45:09,,,,,,,
-event,drop,drop,46.742,46.742,0.000,00:00:46:19,,,,,0.97,,
-event,breakdown_start,breakdown_start,77.276,77.276,0.000,00:01:17:07,,,,,,,
-event,buildup_start,buildup_start,84.939,99.474,14.535,00:01:24:23,,,,,,,
-event,drop,drop,99.474,99.474,0.000,00:01:39:12,,,,,0.97,,
-event,vocals_in,vocals_in,99.962,105.581,5.619,00:01:39:24,,,,,0.67,,
-event,vocals_out,vocals_out,105.581,105.581,0.000,00:01:45:15,,,,,,,
-event,vocals_in,vocals_in,125.736,132.772,7.036,00:02:05:18,,,,,0.69,,
-event,buildup_start,buildup_start,129.474,144.498,15.024,00:02:09:12,,,,,,,
-event,vocals_out,vocals_out,132.772,132.772,0.000,00:02:12:19,,,,,,,
-event,pre_drop,pre_drop,143.081,144.498,1.417,00:02:23:02,,,,,,,
-event,drop,drop,144.498,144.498,0.000,00:02:24:12,,,,,1.0,,
-event,buildup_start,buildup_start,174.962,190.891,15.929,00:02:54:24,,,,,,,
-event,vocals_in,vocals_in,176.820,180.582,3.762,00:02:56:20,,,,,0.67,,
-event,vocals_out,vocals_out,180.582,180.582,0.000,00:03:00:15,,,,,,,
-event,pre_drop,pre_drop,189.939,190.891,0.952,00:03:09:23,,,,,,,
-event,drop,drop,190.891,190.891,0.000,00:03:10:22,,,,,0.94,,
-event,outro_start,outro_start,221.588,221.588,0.000,00:03:41:15,,,,,,,
+section,Intro,intro,0.000,15.109,15.109,00:00:00:00,8,0.467,-23.2,steady,,no,0.000
+section,Groove,groove,15.109,30.109,15.000,00:00:15:03,8,0.797,-11.3,steady,,no,0.000
+section,Buildup 1,buildup,30.109,46.984,16.875,00:00:30:03,9,0.726,-13.8,rising,,no,0.000
+section,Drop 1,drop,46.984,76.985,30.000,00:00:47:00,16,0.877,-8.4,steady,,no,0.000
+section,Breakdown,breakdown,76.985,84.485,7.500,00:01:17:00,4,0.231,-31.7,rising,,no,0.000
+section,Buildup 2,buildup,84.485,99.485,15.000,00:01:24:12,8,0.638,-17.0,steady,,no,0.000
+section,Drop 2,drop,99.485,129.486,30.000,00:01:39:12,16,0.844,-9.6,rising,,no,0.313
+section,Buildup 3,buildup,129.486,144.486,15.000,00:02:09:12,8,0.405,-25.4,steady,,no,0.219
+section,Drop 3,drop,144.486,174.486,30.000,00:02:24:12,16,0.789,-11.6,rising,,no,0.000
+section,Buildup 4,buildup,174.486,191.361,16.875,00:02:54:12,9,0.746,-13.1,steady,,no,0.222
+section,Drop 4,drop,191.361,221.362,30.000,00:03:11:09,16,0.885,-8.2,steady,,no,0.000
+section,Outro,outro,221.362,236.309,14.948,00:03:41:09,8,0.104,-36.3,falling,,no,0.000
+event,bass_in,bass_in,15.109,15.109,0.000,00:00:15:03,,,,,0.78,,
+event,buildup_start,buildup_start,30.109,46.984,16.875,00:00:30:03,,,,,,,
+event,pre_drop,pre_drop,45.109,46.984,1.875,00:00:45:03,,,,,,,
+event,drop,drop,46.984,46.984,0.000,00:00:47:00,,,,,0.97,,
+event,breakdown_start,breakdown_start,76.985,76.985,0.000,00:01:17:00,,,,,,,
+event,buildup_start,buildup_start,84.485,99.485,15.000,00:01:24:12,,,,,,,
+event,drop,drop,99.485,99.485,0.000,00:01:39:12,,,,,0.96,,
+event,vocals_in,vocals_in,99.954,105.579,5.625,00:01:39:24,,,,,0.67,,
+event,vocals_out,vocals_out,105.579,105.579,0.000,00:01:45:14,,,,,,,
+event,vocals_in,vocals_in,125.735,132.767,7.032,00:02:05:18,,,,,0.69,,
+event,buildup_start,buildup_start,129.486,144.486,15.000,00:02:09:12,,,,,,,
+event,vocals_out,vocals_out,132.767,132.767,0.000,00:02:12:19,,,,,,,
+event,pre_drop,pre_drop,143.079,144.486,1.407,00:02:23:02,,,,,,,
+event,drop,drop,144.486,144.486,0.000,00:02:24:12,,,,,1.0,,
+event,buildup_start,buildup_start,174.486,191.361,16.875,00:02:54:12,,,,,,,
+event,vocals_in,vocals_in,176.830,180.580,3.750,00:02:56:21,,,,,0.67,,
+event,vocals_out,vocals_out,180.580,180.580,0.000,00:03:00:14,,,,,,,
+event,pre_drop,pre_drop,189.955,191.361,1.406,00:03:09:24,,,,,,,
+event,drop,drop,191.361,191.361,0.000,00:03:11:09,,,,,0.94,,
+event,outro_start,outro_start,221.362,221.362,0.000,00:03:41:09,,,,,,,
