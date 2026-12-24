@@ -14,3 +14,9 @@ Each folder has `result.json` (the full response) and the exports:
 `youtube-chapters.txt`, `light-cues.json`, `light-cues.csv`,
 `beat-colours.csv` and `cues.mid`. Field meanings are in
 [`docs/response-format.md`](../docs/response-format.md).
+
+**Drop times in Sky High.** These files show version 2026.12.17c. Since version
+[2026.12.24a](https://gryphome.eu/analysis/changelog#analyser-24a) the beats in
+this track are corrected by half a beat in places, and the drops are at 46.98,
+99.49, 144.49 and 191.36 seconds (in these files: 46.74, 99.47, 144.50 and
+190.89). A new analysis of the same song gives the corrected times.
