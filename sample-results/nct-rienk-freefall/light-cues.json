@@ -65,7 +65,7 @@
    "section": "Drop 1",
    "intensity": 0.91,
    "duration": 0.186,
-   "colour": "#28acf7"
+   "colour": "#29acf7"
   },
   {
    "t": 47.972,
@@ -1967,7 +1967,7 @@
  ],
  "palette": {
   "family": "teal",
-  "home": "#2ea9b7",
+  "home": "#27aebf",
   "weave": {
    "left": "#cab10b",
    "main": "#0acbe2",

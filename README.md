@@ -87,7 +87,7 @@ A shortened result for *Elektronomia – Sky High* (the full one is in
 |---|---|---|---|
 | [Elektronomia – Sky High](sample-results/elektronomia-sky-high/) | 128 BPM | C minor (5A) | intro, groove, 4 × build-up → drop, breakdown, outro |
 | [Max Brhon – Humanity](sample-results/max-brhon-humanity/) | 110 BPM | F minor (4A) | intro, 2 × build-up → drop, breakdown, outro |
-| [NCT & Rienk – Freefall](sample-results/nct-rienk-freefall/) | 174 BPM | F# minor (11A) | intro, groove, drop, breakdowns, build-up, drop, outro |
+| [NCT & Rienk – Freefall](sample-results/nct-rienk-freefall/) | 174 BPM | C# minor (12A) | intro, groove, drop, breakdowns, build-up, drop, outro |
 
 ## Export formats
 

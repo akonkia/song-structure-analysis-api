@@ -6,7 +6,7 @@ t,type,section,duration,intensity,colour,rate_start_hz,rate_end_hz,from,to
 46.556,pulse,Drop 1,0.174,0.86,#275cf7,,,,
 46.904,pulse,Drop 1,0.174,0.9,#2961f7,,,,
 47.253,pulse,Drop 1,0.174,0.86,#295ef7,,,,
-47.601,pulse,Drop 1,0.186,0.91,#28acf7,,,,
+47.601,pulse,Drop 1,0.186,0.91,#29acf7,,,,
 47.972,pulse,Drop 1,0.174,0.87,#2a60f8,,,,
 48.321,pulse,Drop 1,0.174,0.92,#2a5cf8,,,,
 48.669,pulse,Drop 1,0.174,0.88,#2b5df8,,,,

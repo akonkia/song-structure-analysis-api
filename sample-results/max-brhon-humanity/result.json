@@ -1,7 +1,7 @@
 {
  "meta": {
   "schema": "structure.v1",
-  "analyzer_version": "structure-2026.12.17c",
+  "analyzer_version": "structure-2026.12.24a",
   "input_schema": "audio-arm.v1",
   "source": "Max Brhon - Humanity",
   "status_code": 0,
@@ -19,9 +19,9 @@
   "tempo_alternative": 54.997,
   "tempo_note": null,
   "key": 5,
-  "key_confidence": 0.692,
+  "key_confidence": 0.919,
   "mode": 0,
-  "mode_confidence": 0.692,
+  "mode_confidence": 0.919,
   "time_signature": 4,
   "time_signature_confidence": 0.62,
   "meter": {
@@ -41,21 +41,24 @@
   "mode_name": "minor",
   "camelot": "4A",
   "genre": {
+   "label": "electronic",
+   "confidence": 0.79,
    "top": [
     {
      "label": "electronic",
-     "share": 0.264
+     "share": 0.537
     },
     {
-     "label": "electronic dance music",
-     "share": 0.139
+     "label": "pop",
+     "share": 0.247
     },
     {
-     "label": "dubstep",
-     "share": 0.116
+     "label": "hip-hop",
+     "share": 0.09
     }
    ],
-   "method": "Google YAMNet AudioSet genre classes, averaged over the whole track; share = class mean / sum over the genre classes. Coarse (AudioSet has no sub-genres); beta"
+   "basis": "audio",
+   "method": "learned from our own analyses of about 4,800 released songs and their artists' known genres; label is null when we are not sure, top lists the candidates; right for about 8 in 10 of the songs it names a genre for; beta"
   },
   "music_type": {
    "type": "electronic",
@@ -83,7 +86,27 @@
   },
   "beat_period": 0.5455,
   "num_drops": 2,
-  "vocal_share": 0.041
+  "vocal_share": 0.041,
+  "audio_descriptors": {
+   "spectral_flux": 0.0712,
+   "onset_rate": 4.1865,
+   "spectral_centroid": 1436.3816,
+   "dynamic_complexity": 4.899,
+   "dfa_danceability": 1.1398
+  },
+  "loudness_lufs": -7.3,
+  "loudness_range_lu": 12.4,
+  "true_peak_dbtp": 1.7,
+  "loudness_lufs_note": "measured: EBU R128 integrated loudness, loudness range and true peak (FFmpeg ebur128); 'loudness' stays the older energy-based estimate",
+  "energy": 59,
+  "danceability": 83,
+  "valence": 58,
+  "character_scores": {
+   "status": "beta",
+   "basis": "audio",
+   "method": "edv-2026.12.20b",
+   "note": "beta: our own 0-100 scores. energy = loudness, density, sustained level, tempo, arousal of the mood and (basis 'audio') spectral activity; danceability = beat clarity and steadiness, dance tempo, 4/4 and groove; valence = colour of the mood, major/minor and lift. Not Spotify's values, and not on the same scale"
+  }
  },
  "bars": [
   {
@@ -6058,9 +6081,9 @@
    "tempo": 109.994,
    "tempo_confidence": 0.8,
    "key": 5,
-   "key_confidence": 0.692,
+   "key_confidence": 0.919,
    "mode": 0,
-   "mode_confidence": 0.692,
+   "mode_confidence": 0.919,
    "time_signature": 4,
    "time_signature_confidence": 0.62,
    "index": 0,
@@ -6091,9 +6114,9 @@
    "tempo": 109.994,
    "tempo_confidence": 0.8,
    "key": 5,
-   "key_confidence": 0.692,
+   "key_confidence": 0.919,
    "mode": 0,
-   "mode_confidence": 0.692,
+   "mode_confidence": 0.919,
    "time_signature": 4,
    "time_signature_confidence": 0.62,
    "index": 1,
@@ -6124,9 +6147,9 @@
    "tempo": 109.994,
    "tempo_confidence": 0.8,
    "key": 5,
-   "key_confidence": 0.692,
+   "key_confidence": 0.919,
    "mode": 0,
-   "mode_confidence": 0.692,
+   "mode_confidence": 0.919,
    "time_signature": 4,
    "time_signature_confidence": 0.62,
    "index": 2,
@@ -6157,9 +6180,9 @@
    "tempo": 109.994,
    "tempo_confidence": 0.8,
    "key": 5,
-   "key_confidence": 0.692,
+   "key_confidence": 0.919,
    "mode": 0,
-   "mode_confidence": 0.692,
+   "mode_confidence": 0.919,
    "time_signature": 4,
    "time_signature_confidence": 0.62,
    "index": 3,
@@ -6190,9 +6213,9 @@
    "tempo": 109.994,
    "tempo_confidence": 0.8,
    "key": 5,
-   "key_confidence": 0.692,
+   "key_confidence": 0.919,
    "mode": 0,
-   "mode_confidence": 0.692,
+   "mode_confidence": 0.919,
    "time_signature": 4,
    "time_signature_confidence": 0.62,
    "index": 4,
@@ -6223,9 +6246,9 @@
    "tempo": 109.994,
    "tempo_confidence": 0.8,
    "key": 5,
-   "key_confidence": 0.692,
+   "key_confidence": 0.919,
    "mode": 0,
-   "mode_confidence": 0.692,
+   "mode_confidence": 0.919,
    "time_signature": 4,
    "time_signature_confidence": 0.62,
    "index": 5,
@@ -6256,9 +6279,9 @@
    "tempo": 109.994,
    "tempo_confidence": 0.8,
    "key": 5,
-   "key_confidence": 0.692,
+   "key_confidence": 0.919,
    "mode": 0,
-   "mode_confidence": 0.692,
+   "mode_confidence": 0.919,
    "time_signature": 4,
    "time_signature_confidence": 0.62,
    "index": 6,
@@ -6370,18 +6393,18 @@
   "family": "teal",
   "palette": "auto",
   "auto_family": "teal",
-  "home": "#30b59c",
+  "home": "#2cba9f",
   "weave": {
    "left": "#c6ad0b",
    "main": "#0adeb7",
    "right": "#0a28e8"
   },
   "swatches": [
-   "#265b35",
-   "#28845a",
-   "#2eae96",
-   "#4cbaca",
-   "#78a1cf"
+   "#245d34",
+   "#25875b",
+   "#2ab299",
+   "#48bdcf",
+   "#74a0d2"
   ],
   "valence": 0.375,
   "aggression": 0.26,
@@ -6397,7 +6420,7 @@
      "#1091e7",
      "#d1ba0f",
      "#13dd0e",
-     "#0fe6dc",
+     "#0ee6dc",
      "#1031eb",
      "#1130e8"
     ],
@@ -6411,7 +6434,7 @@
      "#1096e7",
      "#d0ab0f",
      "#0ede14",
-     "#0fe6da",
+     "#0ee6da",
      "#1031eb",
      "#1130e8"
     ],
@@ -6424,8 +6447,8 @@
      "#cb8c11",
      "#109de7",
      "#cfa50f",
-     "#0edf20",
-     "#0fe6d8",
+     "#0edf1f",
+     "#0ee6d8",
      "#1031eb",
      "#1130e8"
     ],
@@ -6439,7 +6462,7 @@
      "#10a6e6",
      "#cfa30f",
      "#0edf26",
-     "#0fe6d3",
+     "#0ee6d3",
      "#1030eb",
      "#1130e8"
     ],
@@ -6453,7 +6476,7 @@
      "#10ace6",
      "#cfa50f",
      "#0ee035",
-     "#0fe6d3",
+     "#0ee6d3",
      "#1031eb",
      "#1130e8"
     ],
@@ -6467,7 +6490,7 @@
      "#10b7e5",
      "#cfa30f",
      "#0ee03a",
-     "#0fe5cc",
+     "#0ee6cc",
      "#1030eb",
      "#1130e8"
     ],
@@ -6481,7 +6504,7 @@
      "#10c0e5",
      "#cfa30f",
      "#0ee142",
-     "#0fe5c6",
+     "#0ee5c6",
      "#1030eb",
      "#1130e8"
     ],
@@ -6494,7 +6517,7 @@
      "#cc8b11",
      "#10cce6",
      "#d0a40f",
-     "#0ee249",
+     "#0de249",
      "#0ee6bf",
      "#1030ed",
      "#1130ea"
@@ -6505,10 +6528,10 @@
    {
     "t": 5.341,
     "colours": [
-     "#cc8b11",
-     "#10d6e6",
+     "#cc8c11",
+     "#0fd6e6",
      "#d1a50f",
-     "#0ee34e",
+     "#0de34e",
      "#0ee6b9",
      "#1030ed",
      "#1130ea"
@@ -6537,9 +6560,9 @@
      "#0fe5e2",
      "#d1a70f",
      "#0de459",
-     "#0ee6b5",
+     "#0ee6b6",
      "#1031ed",
-     "#1131ea"
+     "#1130ea"
     ],
     "level": 0.029,
     "white": 0.096
@@ -6550,7 +6573,7 @@
      "#cc8b11",
      "#0fe4d6",
      "#d0a40f",
-     "#0ee356",
+     "#0de356",
      "#0ee5ae",
      "#1030ed",
      "#1130ea"
@@ -6563,11 +6586,11 @@
     "colours": [
      "#cc8d11",
      "#0fe4cb",
-     "#d0a60f",
+     "#d1a60f",
      "#0de35a",
      "#0ee5b1",
      "#1031ed",
-     "#1131ea"
+     "#1130ea"
     ],
     "level": 0.019,
     "white": 0.094
@@ -6576,9 +6599,9 @@
     "t": 8.197,
     "colours": [
      "#cc8b11",
-     "#10e2b6",
-     "#d0a40f",
-     "#0ee354",
+     "#0fe2b7",
+     "#d0a50f",
+     "#0de354",
      "#0ee5ab",
      "#1030ed",
      "#1130ea"
@@ -6590,12 +6613,12 @@
     "t": 8.754,
     "colours": [
      "#cc8d11",
-     "#10e1a9",
+     "#0fe2a9",
      "#d0a60f",
-     "#0ee355",
+     "#0de355",
      "#0ee5b1",
-     "#1031ec",
-     "#1131e9"
+     "#1031ed",
+     "#1130ea"
     ],
     "level": 0.016,
     "white": 0.093
@@ -6623,7 +6646,7 @@
      "#0de743",
      "#0eeab4",
      "#1132f0",
-     "#1131ef"
+     "#1031ef"
     ],
     "level": 0.08,
     "white": 0.11
@@ -6634,8 +6657,8 @@
      "#d08f11",
      "#0fe373",
      "#d5a80f",
-     "#0de536",
-     "#0eeab4",
+     "#0de636",
+     "#0eeab5",
      "#1131f0",
      "#1130ee"
     ],
@@ -6668,15 +6691,15 @@
      "#1333ef"
     ],
     "level": 0.148,
-    "white": 0.126
+    "white": 0.125
    },
    {
     "t": 12.074,
     "colours": [
-     "#d69510",
-     "#0fe63d",
+     "#d79510",
+     "#0ee63d",
      "#dbae0e",
-     "#17e90d",
+     "#17e90c",
      "#0df1c6",
      "#1536f1",
      "#1534f0"
@@ -6691,9 +6714,9 @@
      "#0fe637",
      "#dbae0e",
      "#21e80d",
-     "#0df1d7",
-     "#1536f1",
-     "#1534f0"
+     "#0df2d7",
+     "#1535f1",
+     "#1434f0"
     ],
     "level": 0.175,
     "white": 0.132
@@ -6707,7 +6730,7 @@
      "#18e30d",
      "#0eece0",
      "#1132f0",
-     "#1130ee"
+     "#1030ef"
     ],
     "level": 0.085,
     "white": 0.111
@@ -6718,9 +6741,9 @@
      "#d89610",
      "#0ee737",
      "#dcaf0e",
-     "#46e70d",
+     "#46e70c",
      "#0ef2f1",
-     "#1636f1",
+     "#1636f2",
      "#1535f0"
     ],
     "level": 0.173,
@@ -6732,8 +6755,8 @@
      "#dc8f0f",
      "#0eeb34",
      "#e0b50d",
-     "#66e90c",
-     "#12e2f3",
+     "#66ea0c",
+     "#12e3f3",
      "#1837f3",
      "#1835f1"
     ],
@@ -6743,7 +6766,7 @@
    {
     "t": 14.791,
     "colours": [
-     "#db8e10",
+     "#db8e0f",
      "#0eea30",
      "#e0b50e",
      "#77e80c",
@@ -6752,7 +6775,7 @@
      "#1835f1"
     ],
     "level": 0.229,
-    "white": 0.146
+    "white": 0.145
    },
    {
     "t": 15.325,
@@ -6760,33 +6783,33 @@
      "#de910f",
      "#0eed2f",
      "#e2b70d",
-     "#9ae80c",
+     "#9be90c",
      "#14c7f4",
      "#1a38f3",
-     "#1a37f2"
+     "#1937f2"
     ],
     "level": 0.283,
-    "white": 0.157
+    "white": 0.156
    },
    {
     "t": 15.882,
     "colours": [
-     "#dd9c0f",
+     "#de9c0f",
      "#0eec24",
      "#e2b50d",
      "#9de80c",
-     "#14c3f4",
+     "#14c4f4",
      "#1a3af3",
-     "#1939f1"
+     "#1939f2"
     ],
     "level": 0.282,
-    "white": 0.156
+    "white": 0.155
    },
    {
     "t": 16.417,
     "colours": [
      "#df9f0f",
-     "#0eed2b",
+     "#0dee2b",
      "#e3b80d",
      "#ade80c",
      "#16aff4",
@@ -6800,10 +6823,10 @@
     "t": 16.974,
     "colours": [
      "#dd900f",
-     "#0eeb2f",
+     "#0eec2f",
      "#e1b60d",
      "#a9e60c",
-     "#15a2f4",
+     "#15a3f4",
      "#1937f3",
      "#1936f1"
     ],
@@ -6817,7 +6840,7 @@
      "#0ee53b",
      "#daaf0e",
      "#8ae10d",
-     "#1195f2",
+     "#1095f2",
      "#1433f1",
      "#1431f0"
     ],
@@ -6828,11 +6851,11 @@
     "t": 18.065,
     "colours": [
      "#df910f",
-     "#0df065",
+     "#0df165",
      "#e3b80d",
      "#e7e00c",
      "#1870f4",
-     "#1a39f3",
+     "#1a38f3",
      "#1a37f2"
     ],
     "level": 0.266,
@@ -6859,7 +6882,7 @@
      "#0df275",
      "#e4bb0d",
      "#e7d70c",
-     "#1a4af4",
+     "#1a4af5",
      "#1b39f3",
      "#1a43f2"
     ],
@@ -6888,7 +6911,7 @@
      "#e3b80d",
      "#e6d20c",
      "#1b41f4",
-     "#1b39f3",
+     "#1a39f3",
      "#195af2"
     ],
     "level": 0.305,
@@ -6930,7 +6953,7 @@
      "#d9af0e",
      "#98df0d",
      "#1434f2",
-     "#1433f1",
+     "#1432f1",
      "#1169f0"
     ],
     "level": 0.15,
@@ -6944,7 +6967,7 @@
      "#e4b90d",
      "#a4ea0c",
      "#1c3bf5",
-     "#1b39f3",
+     "#1b39f4",
      "#186cf2"
     ],
     "level": 0.291,
@@ -6954,11 +6977,11 @@
     "t": 22.965,
     "colours": [
      "#e4950e",
-     "#12f3b0",
+     "#12f4b0",
      "#e8bd0c",
      "#99ee0b",
      "#1e3df5",
-     "#1d3cf4",
+     "#1d3bf4",
      "#1b69f3"
     ],
     "level": 0.339,
@@ -6976,14 +6999,14 @@
      "#1a62f3"
     ],
     "level": 0.33,
-    "white": 0.168
+    "white": 0.167
    },
    {
     "t": 24.056,
     "colours": [
-     "#e2910f",
+     "#e2920f",
      "#11f39f",
-     "#e6be0d",
+     "#e7be0d",
      "#7bef0b",
      "#1d3cf5",
      "#1d3bf4",
@@ -7013,7 +7036,7 @@
      "#0ff281",
      "#e6bd0d",
      "#65ef0b",
-     "#1d3cf5",
+     "#1c3cf5",
      "#1c3bf4",
      "#196ff2"
     ],
@@ -7024,11 +7047,11 @@
     "t": 25.704,
     "colours": [
      "#e1910f",
-     "#0ff282",
+     "#0ff382",
      "#e6bd0d",
-     "#48f00b",
+     "#48f10b",
      "#1c3cf5",
-     "#1c3bf4",
+     "#1c3af4",
      "#196bf2"
     ],
     "level": 0.33,
@@ -7041,7 +7064,7 @@
      "#0df294",
      "#e2b90d",
      "#14ef0b",
-     "#1938f5",
+     "#1838f5",
      "#1837f3",
      "#165cf2"
     ],
@@ -7052,7 +7075,7 @@
     "t": 26.796,
     "colours": [
      "#e9990d",
-     "#11f462",
+     "#11f562",
      "#edc20b",
      "#13f54f",
      "#2240f6",
@@ -7066,7 +7089,7 @@
     "t": 27.33,
     "colours": [
      "#ec9c0d",
-     "#13f545",
+     "#12f545",
      "#f0c50b",
      "#17f571",
      "#2443f6",
@@ -7079,13 +7102,13 @@
    {
     "t": 27.887,
     "colours": [
-     "#e9960d",
+     "#e9970d",
      "#10f442",
-     "#edc40c",
+     "#edc40b",
      "#17f59c",
      "#2240f6",
      "#203ff6",
-     "#203df4"
+     "#203df5"
     ],
     "level": 0.433,
     "white": 0.187
@@ -7107,9 +7130,9 @@
    {
     "t": 28.979,
     "colours": [
-     "#ea990d",
+     "#eb990d",
      "#1cf40e",
-     "#eec40b",
+     "#efc50b",
      "#19f6bb",
      "#2341f6",
      "#213ff6",
@@ -7163,9 +7186,9 @@
    {
     "t": 31.161,
     "colours": [
-     "#ec9c0d",
+     "#ec9c0c",
      "#a4f10b",
-     "#f0c40b",
+     "#f0c40a",
      "#1fc9f6",
      "#2442f6",
      "#2240f6",
@@ -7193,10 +7216,10 @@
     "colours": [
      "#e9c10d",
      "#ebcd0c",
-     "#ecc30c",
+     "#ecc30b",
      "#1db4f6",
      "#2140f6",
-     "#203ef5",
+     "#203ef6",
      "#1f3df4"
     ],
     "level": 0.43,
@@ -7233,16 +7256,16 @@
    {
     "t": 33.878,
     "colours": [
-     "#ebc30c",
-     "#ecbe0b",
-     "#eecb0a",
+     "#ecc30c",
+     "#edbe0b",
+     "#efcb0a",
      "#208cf6",
      "#2241f6",
      "#203ff6",
      "#1f3df6"
     ],
     "level": 0.514,
-    "white": 0.193
+    "white": 0.192
    },
    {
     "t": 34.435,
@@ -7303,9 +7326,9 @@
    {
     "t": 36.618,
     "colours": [
-     "#f08a0c",
-     "#f2d10c",
-     "#f4de0b",
+     "#f18a0c",
+     "#f2d10b",
+     "#f4de0a",
      "#2674f6",
      "#2747f6",
      "#2645f6",
@@ -7317,7 +7340,7 @@
    {
     "t": 37.152,
     "colours": [
-     "#ecc90d",
+     "#edc90d",
      "#eecb0c",
      "#f0d80b",
      "#2360f6",
@@ -7332,8 +7355,8 @@
     "t": 37.709,
     "colours": [
      "#ec880c",
-     "#eecb0c",
-     "#f0d70b",
+     "#eecb0b",
+     "#f0d70a",
      "#235af6",
      "#2343f6",
      "#2141f6",
@@ -7373,7 +7396,7 @@
    {
     "t": 39.358,
     "colours": [
-     "#ef820b",
+     "#ef820a",
      "#f1d40a",
      "#f2e00a",
      "#2549f6",
@@ -7438,7 +7461,7 @@
      "#1e75f6"
     ],
     "level": 0.478,
-    "white": 0.195
+    "white": 0.194
    },
    {
     "t": 42.075,
@@ -8665,7 +8688,7 @@
      "#4fe80e",
      "#14ddf4",
      "#13f5df",
-     "#0cef17",
+     "#0cf017",
      "#1a3ef3",
      "#1a3cf2"
     ],
@@ -8677,7 +8700,7 @@
     "colours": [
      "#db9110",
      "#31e60e",
-     "#12e2f3",
+     "#11e2f3",
      "#10f4d9",
      "#0dec1c",
      "#1839f2",
@@ -8689,7 +8712,7 @@
    {
     "t": 90.613,
     "colours": [
-     "#db9910",
+     "#db990f",
      "#0ee91c",
      "#11e7f3",
      "#10f4e0",
@@ -8706,9 +8729,9 @@
      "#db900f",
      "#0eeb41",
      "#10f3f0",
-     "#10f4e3",
+     "#10f5e3",
      "#0dee42",
-     "#173df2",
+     "#173df3",
      "#1737f1"
     ],
     "level": 0.267,
@@ -8721,12 +8744,12 @@
      "#0ded66",
      "#10f1f3",
      "#10f5f3",
-     "#0cef61",
+     "#0cf061",
      "#1738f3",
-     "#1737f1"
+     "#1736f1"
     ],
     "level": 0.247,
-    "white": 0.149
+    "white": 0.148
    },
    {
     "t": 92.254,
@@ -8735,7 +8758,7 @@
      "#0eea6f",
      "#0df3ea",
      "#0df4e3",
-     "#0deb51",
+     "#0deb50",
      "#1535f2",
      "#1434f1"
     ],
@@ -8747,9 +8770,9 @@
     "colours": [
      "#d78610",
      "#0eeb93",
-     "#0df3ea",
+     "#0cf3ea",
      "#0df4ef",
-     "#0dec65",
+     "#0dec64",
      "#1435f2",
      "#1434f1"
     ],
@@ -8761,9 +8784,9 @@
     "colours": [
      "#d68b10",
      "#0eeb99",
-     "#0cf1d8",
-     "#0df4e7",
-     "#0dea56",
+     "#0cf2d8",
+     "#0cf4e7",
+     "#0deb56",
      "#1435f2",
      "#1433f0"
     ],
@@ -8789,10 +8812,10 @@
     "colours": [
      "#d28210",
      "#0ee9bd",
-     "#0dedd2",
+     "#0dedd3",
      "#0cf1e4",
      "#0de761",
-     "#1133f1",
+     "#1132f1",
      "#1131ef"
     ],
     "level": 0.128,
@@ -8805,7 +8828,7 @@
      "#0eeac0",
      "#0decb2",
      "#0cf1df",
-     "#0de64f",
+     "#0de74f",
      "#1233f1",
      "#1131ef"
     ],
@@ -8815,8 +8838,8 @@
    {
     "t": 95.537,
     "colours": [
-     "#d08811",
-     "#0fe8c5",
+     "#d08810",
+     "#0fe8c6",
      "#0ee9a4",
      "#0ceed3",
      "#0ee448",
@@ -8858,24 +8881,24 @@
     "t": 97.152,
     "colours": [
      "#d78710",
-     "#0eefdf",
+     "#0defdf",
      "#0dec73",
-     "#0eebf4",
+     "#0debf4",
      "#0de938",
      "#1435f2",
-     "#1434f0"
+     "#1433f1"
     ],
     "level": 0.179,
-    "white": 0.134
+    "white": 0.133
    },
    {
     "t": 97.71,
     "colours": [
-     "#d78a10",
+     "#d78a0f",
      "#0df0db",
      "#0dec5f",
      "#0ee9f4",
-     "#0de823",
+     "#0de923",
      "#1435f2",
      "#1434f1"
     ],
@@ -8889,7 +8912,7 @@
      "#0df2cd",
      "#0cee4c",
      "#10e3f5",
-     "#16ea0d",
+     "#16ea0c",
      "#1637f3",
      "#1636f1"
     ],
@@ -8901,7 +8924,7 @@
     "colours": [
      "#da890f",
      "#0df1cd",
-     "#0dec42",
+     "#0ded42",
      "#10e7f4",
      "#1de90d",
      "#1637f2",
@@ -8915,11 +8938,11 @@
     "colours": [
      "#dc8b0f",
      "#0ef2ba",
-     "#0cee38",
-     "#12def5",
+     "#0cef38",
+     "#12dff5",
      "#3be90d",
      "#1839f3",
-     "#1837f2"
+     "#1737f2"
     ],
     "level": 0.282,
     "white": 0.155
@@ -8931,12 +8954,12 @@
      "#0ef2a7",
      "#0cf033",
      "#13ddf5",
-     "#5be90d",
+     "#5be90c",
      "#193af3",
      "#1938f2"
     ],
     "level": 0.298,
-    "white": 0.161
+    "white": 0.16
    },
    {
     "t": 100.426,
@@ -8946,7 +8969,7 @@
      "#0cef3c",
      "#12d7f5",
      "#56e80c",
-     "#1838f3",
+     "#1738f3",
      "#1737f2"
     ],
     "level": 0.255,
@@ -8959,7 +8982,7 @@
      "#0ef299",
      "#0cf13a",
      "#14d6f5",
-     "#75e80d",
+     "#75e80c",
      "#1a3af3",
      "#1939f2"
     ],
@@ -8983,11 +9006,11 @@
    {
     "t": 102.075,
     "colours": [
-     "#de8f0f",
+     "#df8f0f",
      "#0df288",
      "#0cf137",
      "#13e0f5",
-     "#8fe70d",
+     "#8fe70c",
      "#193af3",
      "#1938f2"
     ],
@@ -9002,7 +9025,7 @@
      "#0cf236",
      "#14e8f5",
      "#aae60d",
-     "#1a3bf4",
+     "#1a3af4",
      "#1a39f2"
     ],
     "level": 0.33,
@@ -9025,16 +9048,16 @@
    {
     "t": 103.724,
     "colours": [
-     "#e1920f",
+     "#e1920e",
      "#0df258",
      "#0cf33f",
      "#15f4f5",
-     "#e6c80d",
+     "#e6c80c",
      "#1b3bf4",
      "#1b3af3"
     ],
     "level": 0.356,
-    "white": 0.171
+    "white": 0.17
    },
    {
     "t": 104.258,
@@ -9055,24 +9078,24 @@
     "colours": [
      "#d98b0f",
      "#0dec82",
-     "#0dec47",
+     "#0cec47",
      "#0ef4f4",
      "#9ae00d",
      "#1536f2",
      "#1534f1"
     ],
     "level": 0.215,
-    "white": 0.142
+    "white": 0.141
    },
    {
     "t": 105.349,
     "colours": [
-     "#df900f",
+     "#e0900f",
      "#0df04f",
      "#0df366",
      "#13f5e4",
      "#e4ba0d",
-     "#1a3af3",
+     "#1a3af4",
      "#1a39f2"
     ],
     "level": 0.302,
@@ -9083,7 +9106,7 @@
     "colours": [
      "#e5940e",
      "#0df339",
-     "#12f590",
+     "#11f590",
      "#16f5d2",
      "#e9bc0c",
      "#1d3df5",
@@ -9099,7 +9122,7 @@
      "#0cf239",
      "#0ff486",
      "#13f5c3",
-     "#e6b90c",
+     "#e6ba0c",
      "#1c3cf4",
      "#1b3af3"
     ],
@@ -9109,7 +9132,7 @@
    {
     "t": 106.974,
     "colours": [
-     "#e4950e",
+     "#e5950e",
      "#0df32b",
      "#12f598",
      "#13f599",
@@ -9124,10 +9147,10 @@
     "t": 107.532,
     "colours": [
      "#e1920f",
-     "#0df032",
+     "#0df132",
      "#0ff47a",
      "#11f592",
-     "#e5b90d",
+     "#e6b90d",
      "#1c3cf4",
      "#1b3af3"
     ],
@@ -9165,13 +9188,13 @@
    {
     "t": 109.157,
     "colours": [
-     "#de8f0f",
+     "#de8f0e",
      "#0def50",
      "#0ef4a4",
-     "#0cf562",
+     "#0bf562",
      "#b2e40c",
      "#1939f4",
-     "#1838f2"
+     "#1837f2"
     ],
     "level": 0.279,
     "white": 0.157
@@ -9183,7 +9206,7 @@
      "#0df24b",
      "#11f4ad",
      "#0cf52c",
-     "#b3e70c",
+     "#b3e80c",
      "#1b3bf4",
      "#1b3af3"
     ],
@@ -9193,12 +9216,12 @@
    {
     "t": 110.248,
     "colours": [
-     "#e6960e",
+     "#e7960e",
      "#10f45f",
      "#16f5cc",
      "#33f50c",
      "#9cee0b",
-     "#1f3ef5",
+     "#1e3ef5",
      "#1e3df4"
     ],
     "level": 0.387,
@@ -9221,7 +9244,7 @@
    {
     "t": 111.34,
     "colours": [
-     "#e5930e",
+     "#e6930e",
      "#10f472",
      "#14f5c0",
      "#64f30a",
@@ -9235,13 +9258,13 @@
    {
     "t": 111.897,
     "colours": [
-     "#e0910f",
+     "#e1910f",
      "#0df257",
      "#0ff492",
      "#54ef0b",
-     "#87e90d",
+     "#87e90c",
      "#1b3bf4",
-     "#1b3af2"
+     "#1b3af3"
     ],
     "level": 0.349,
     "white": 0.169
@@ -9272,12 +9295,12 @@
      "#1b3af3"
     ],
     "level": 0.345,
-    "white": 0.17
+    "white": 0.169
    },
    {
     "t": 113.522,
     "colours": [
-     "#df8e0e",
+     "#e08e0e",
      "#0df3ab",
      "#0ef5af",
      "#83eb0b",
@@ -9291,7 +9314,7 @@
    {
     "t": 114.056,
     "colours": [
-     "#eb960d",
+     "#eb970d",
      "#18f5db",
      "#15f57e",
      "#f0d10a",
@@ -9339,7 +9362,7 @@
      "#f1d20a",
      "#1af6d0",
      "#2241f6",
-     "#213ff6"
+     "#203ff6"
     ],
     "level": 0.504,
     "white": 0.198
@@ -9361,7 +9384,7 @@
    {
     "t": 116.796,
     "colours": [
-     "#f0810c",
+     "#f0810b",
      "#1ed0f6",
      "#33f510",
      "#f5ef0a",
@@ -9403,7 +9426,7 @@
    {
     "t": 118.445,
     "colours": [
-     "#ef8b0c",
+     "#ef8b0b",
      "#1ea9f6",
      "#96f50a",
      "#f3e30a",
@@ -9417,7 +9440,7 @@
    {
     "t": 118.979,
     "colours": [
-     "#ee900c",
+     "#ef900c",
      "#1fb1f6",
      "#b4f40a",
      "#f4de0a",
@@ -9433,7 +9456,7 @@
     "colours": [
      "#eb9a0d",
      "#1dacf6",
-     "#f0db0b",
+     "#f1db0b",
      "#f1cf0a",
      "#1eb8f6",
      "#2241f6",
@@ -9445,16 +9468,16 @@
    {
     "t": 120.07,
     "colours": [
-     "#e9960d",
+     "#ea960d",
      "#1ba7f6",
      "#eece0b",
-     "#efd00a",
+     "#f0d10a",
      "#1da9f6",
      "#203ff6",
      "#1f3ef5"
     ],
     "level": 0.475,
-    "white": 0.192
+    "white": 0.191
    },
    {
     "t": 120.604,
@@ -9545,7 +9568,7 @@
     "colours": [
      "#f27f0c",
      "#21acf6",
-     "#f5ea0b",
+     "#f5ea0a",
      "#f5f50b",
      "#2576f6",
      "#2646f6",
@@ -9585,7 +9608,7 @@
    {
     "t": 125.527,
     "colours": [
-     "#f07e0c",
+     "#f07e0b",
      "#1fb0f6",
      "#f4e70a",
      "#aaf50b",
@@ -9627,7 +9650,7 @@
    {
     "t": 127.152,
     "colours": [
-     "#f0860b",
+     "#f1860b",
      "#1ec9f6",
      "#f4df0a",
      "#34f512",
@@ -9641,7 +9664,7 @@
    {
     "t": 127.71,
     "colours": [
-     "#f08c0c",
+     "#f18c0c",
      "#1ed8f6",
      "#f4da0a",
      "#2cf513",
@@ -9655,9 +9678,9 @@
    {
     "t": 128.244,
     "colours": [
-     "#eb950c",
+     "#ec950c",
      "#1bd5f6",
-     "#efc80a",
+     "#f0c80a",
      "#2af510",
      "#2256f6",
      "#2140f6",
@@ -9669,7 +9692,7 @@
    {
     "t": 128.801,
     "colours": [
-     "#ee810c",
+     "#ef810b",
      "#1be6f6",
      "#f2e10a",
      "#14f637",
@@ -10369,7 +10392,7 @@
    {
     "t": 156.038,
     "colours": [
-     "#f0ad0a",
+     "#f1ae0a",
      "#f2b90a",
      "#f3c50a",
      "#23a1f6",
@@ -10877,9 +10900,9 @@
      "#e2ac0e",
      "#e6d10d",
      "#1c40f6",
-     "#14e6f4",
+     "#14e6f5",
      "#1966f4",
-     "#1a3bf2"
+     "#1a3bf3"
     ],
     "level": 0.39,
     "white": 0.171
@@ -10892,7 +10915,7 @@
      "#70e40d",
      "#1739f5",
      "#10dff3",
-     "#1554f2",
+     "#1554f3",
      "#1634f1"
     ],
     "level": 0.252,
@@ -10905,7 +10928,7 @@
      "#daa60e",
      "#3be50d",
      "#1537f5",
-     "#0edcf3",
+     "#0ddcf3",
      "#1344f2",
      "#1432f1"
     ],
@@ -10917,14 +10940,14 @@
     "colours": [
      "#d8880f",
      "#daa60e",
-     "#0ce70e",
+     "#0ce80e",
      "#1536f5",
      "#0ddaf3",
      "#1437f2",
      "#1332f1"
     ],
     "level": 0.181,
-    "white": 0.132
+    "white": 0.131
    },
    {
     "t": 178.12,
@@ -10933,7 +10956,7 @@
      "#d99e0e",
      "#0ce92a",
      "#143df5",
-     "#0ce1f3",
+     "#0ce1f4",
      "#133af3",
      "#1239f1"
     ],
@@ -10962,7 +10985,7 @@
      "#0cec59",
      "#143bf5",
      "#0ce9f3",
-     "#1339f2",
+     "#1339f3",
      "#1337f1"
     ],
     "level": 0.169,
@@ -10974,10 +10997,10 @@
      "#d28610",
      "#d4930f",
      "#0de75d",
-     "#1233f3",
+     "#1233f4",
      "#0deee9",
      "#1044f1",
-     "#102fef"
+     "#102ff0"
     ],
     "level": 0.11,
     "white": 0.115
@@ -10989,9 +11012,9 @@
      "#d19010",
      "#0ee469",
      "#1032f3",
-     "#0eeadb",
+     "#0debdb",
      "#0f4cef",
-     "#102fed"
+     "#102eed"
     ],
     "level": 0.072,
     "white": 0.106
@@ -11004,7 +11027,7 @@
      "#0ee37a",
      "#0f31f2",
      "#0ee8d4",
-     "#104fed",
+     "#0f4fed",
      "#112feb"
     ],
     "level": 0.045,
@@ -11028,9 +11051,9 @@
     "t": 182.091,
     "colours": [
      "#cb8a11",
-     "#cd9610",
+     "#cd9710",
      "#0ee399",
-     "#0e32f1",
+     "#0e32f2",
      "#0ee6cd",
      "#1051eb",
      "#1130e9"
@@ -11043,11 +11066,11 @@
     "colours": [
      "#cc8b11",
      "#ce9710",
-     "#0ee4a7",
+     "#0ee4a8",
      "#0e32f2",
-     "#0ee6ce",
+     "#0ee7ce",
      "#1051eb",
-     "#1131e9"
+     "#1130e9"
     ],
     "level": 0.023,
     "white": 0.095
@@ -11055,27 +11078,27 @@
    {
     "t": 183.159,
     "colours": [
-     "#cb8a11",
+     "#cc8a11",
      "#ce9710",
      "#0ee5b6",
      "#0e32f2",
-     "#0ee6ce",
+     "#0ee6cf",
      "#1052eb",
-     "#1131e9"
+     "#1130e9"
     ],
     "level": 0.022,
-    "white": 0.095
+    "white": 0.094
    },
    {
     "t": 183.74,
     "colours": [
      "#d08211",
      "#d28f10",
-     "#0eeacd",
+     "#0deacd",
      "#1133f3",
      "#0eebe4",
      "#0f4aef",
-     "#102fed"
+     "#102fee"
     ],
     "level": 0.074,
     "white": 0.107
@@ -11085,9 +11108,9 @@
     "colours": [
      "#d38510",
      "#d5910f",
-     "#0dedd5",
+     "#0deed6",
      "#1234f3",
-     "#0de9ef",
+     "#0deaef",
      "#104cf1",
      "#1130ef"
     ],
@@ -11111,12 +11134,12 @@
    {
     "t": 185.481,
     "colours": [
-     "#d58810",
-     "#d7950f",
+     "#d5880f",
+     "#d7950e",
      "#0cf0d9",
      "#1338f4",
      "#0cdaf2",
-     "#1154f1",
+     "#1154f2",
      "#1230f0"
     ],
     "level": 0.14,
@@ -11140,12 +11163,12 @@
     "t": 186.572,
     "colours": [
      "#d6910f",
-     "#d89d0e",
+     "#d99d0e",
      "#0cf1d3",
      "#1342f5",
      "#0dcff3",
      "#1164f2",
-     "#1239f1"
+     "#1238f1"
     ],
     "level": 0.156,
     "white": 0.125
@@ -11153,8 +11176,8 @@
    {
     "t": 187.106,
     "colours": [
-     "#d8920f",
-     "#da9e0e",
+     "#d8920e",
+     "#da9e0d",
      "#0bf3cf",
      "#143ff5",
      "#0ec2f4",
@@ -11167,7 +11190,7 @@
    {
     "t": 187.664,
     "colours": [
-     "#d8910e",
+     "#d8920e",
      "#da9e0d",
      "#0bf2c7",
      "#1342f5",
@@ -11197,7 +11220,7 @@
     "colours": [
      "#d28d10",
      "#d4990f",
-     "#0dedd0",
+     "#0cedd0",
      "#1057f4",
      "#0ddaef",
      "#0e7ef0",
@@ -11214,7 +11237,7 @@
      "#0debd2",
      "#0e59f3",
      "#0ddaed",
-     "#0e7fed",
+     "#0e7fee",
      "#1036ee"
     ],
     "level": 0.07,
@@ -11224,11 +11247,11 @@
     "t": 190.009,
     "colours": [
      "#ce8910",
-     "#d0950f",
+     "#d0960f",
      "#0de9ce",
      "#0d5bf3",
      "#0ddaeb",
-     "#0f86eb",
+     "#0e86eb",
      "#1033ec"
     ],
     "level": 0.044,
@@ -11271,7 +11294,7 @@
      "#133cf5",
      "#0caaf5",
      "#0c82f5",
-     "#0f36f4"
+     "#0f35f4"
     ],
     "level": 0.152,
     "white": 0.118
@@ -11296,18 +11319,18 @@
      "#df990f",
      "#e1a50e",
      "#0df366",
-     "#1981f5",
+     "#1881f5",
      "#12f4d6",
      "#15bef3",
      "#1a38f2"
     ],
     "level": 0.392,
-    "white": 0.171
+    "white": 0.17
    },
    {
     "t": 193.399,
     "colours": [
-     "#da9510",
+     "#da9610",
      "#dca20f",
      "#0df077",
      "#157df4",
@@ -11323,7 +11346,7 @@
     "colours": [
      "#d39310",
      "#d6ab0f",
-     "#0dea8f",
+     "#0deb8f",
      "#116df3",
      "#0defdf",
      "#0fb1ef",
@@ -11336,7 +11359,7 @@
     "t": 194.374,
     "colours": [
      "#cf8d11",
-     "#8dd310",
+     "#8dd410",
      "#0ee68e",
      "#0e6bf2",
      "#0eead7",
@@ -11351,8 +11374,8 @@
     "colours": [
      "#cb8a11",
      "#73d110",
-     "#0fe28d",
-     "#0e65f0",
+     "#0ee28d",
+     "#0d65f0",
      "#0ee6d2",
      "#10b3e6",
      "#1130e9"
@@ -11372,7 +11395,7 @@
      "#1130e8"
     ],
     "level": 0.003,
-    "white": 0.09
+    "white": 0.089
    },
    {
     "t": 196.069,
@@ -11381,7 +11404,7 @@
      "#59d210",
      "#0fe184",
      "#0e5aef",
-     "#0ee4c4",
+     "#0ee5c4",
      "#10b4e5",
      "#1131e8"
     ],
@@ -11392,7 +11415,7 @@
     "t": 196.673,
     "colours": [
      "#ca8a11",
-     "#51d210",
+     "#51d310",
      "#0fe07d",
      "#0e57ef",
      "#0ee4b4",
@@ -11405,11 +11428,11 @@
    {
     "t": 197.254,
     "colours": [
-     "#ca8a11",
+     "#ca8b11",
      "#4bd310",
      "#0fe078",
      "#0e53ef",
-     "#0fe3a4",
+     "#0ee3a4",
      "#10b6e5",
      "#1131e8"
     ],
@@ -11425,7 +11448,7 @@
      "#0e5aef",
      "#0fe083",
      "#10bfe4",
-     "#112fe7"
+     "#112ee7"
     ],
     "level": 0.0,
     "white": 0.089
